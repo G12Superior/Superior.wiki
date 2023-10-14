@@ -12,3 +12,4 @@ The superiority unit system is meant for helping students and supervisors of the
 | 4 |  [Students services]()
 | 5 |  [Most frequent questions](https://github.com/G12Superior/Superior/wiki/FAQ)
 | 6 |  [Troubleshooting guide](https://github.com/G12Superior/Superior/wiki/Troubleshooting)
+                             
