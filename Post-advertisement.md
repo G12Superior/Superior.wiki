@@ -12,8 +12,9 @@ You should be a **student** or **supervisor** in Umm Al-Qura University.
 2. Click on the "**add advertisement**" page.
 3. Choose the type of advertisement you want.
 4. If the advertisement is for a journey or course : 
-1. Create a form.
-2. Insert the form link with the advertisement.
+   1. Create a form.
+   2. Insert the form link with the advertisement.
+
 If not :
 Just post your advertisement. 
 5. Add image that represents the advertisement.
