@@ -21,5 +21,20 @@ Now that you have entered the system, you can use it as you wish.
 ## Example 
 
 1. Enter the login page.
+
+
+![image](https://github.com/G12Superior/Superior/blob/main/78DE53A5-89FB-49EA-8026-083EF25A0BBC.png)
+
+2. Fill in your **username** (اسم المستخدم) and **password** (كلمة المرور) information.
+
+
+![image](https://github.com/G12Superior/Superior/blob/main/E53B221D-B187-4613-B7F1-DE4BF01F2392.png)
+
+
+3. Click the **login** button.
+
+
+![](https://github.com/G12Superior/Superior/blob/main/1B7C40F5-9F5D-4B20-895E-53B7DC297771.png)
+
  
 
