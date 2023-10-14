@@ -1,3 +1,4 @@
+## summary
 The goal of this page is to explain solutions to common problems that users encounter
 
 ##  I cannot add a superior student to the list
