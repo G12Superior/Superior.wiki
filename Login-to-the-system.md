@@ -11,8 +11,8 @@ You must be a **student** or **supervisor** in Umm Al-Qura University.
     > If you forgot your password, click **Did you forget your password** button.
 
     > To help you get back your password [click here](#)
-1. You should click **Remember me** (تذكرني لاحقا) button if you want to save your login information.
-1. Click the **login** button.
+1. You should click **”Remember me”** (تذكرني لاحقا) button if you want to save your login information.
+1. Click the **”login”** button.
 
 ## Result
 
@@ -31,7 +31,7 @@ Now that you have entered the system, you can use it as you wish.
 ![image](https://github.com/G12Superior/Superior/blob/main/E53B221D-B187-4613-B7F1-DE4BF01F2392.png)
 
 
-3. Click the **login** button.
+3. Click the **”login”** button.
 
 
 ![](https://github.com/G12Superior/Superior/blob/main/1B7C40F5-9F5D-4B20-895E-53B7DC297771.png)
