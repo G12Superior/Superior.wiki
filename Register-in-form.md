@@ -17,3 +17,12 @@ Suppose you choose "دورة الكايزن" ,this page will appear on the scree
 ![Screen](https://github.com/G12Superior/Superior/blob/8f0b8b21ed04cae76008ebdd91d0c7a4209d8a3f/IMG_7366.jpeg)
 
 Enter your name
+![Name](https://github.com/G12Superior/Superior/blob/1e1f24e0e50c120749bf04706c90913b4bb54004/B40F9A03-0730-4AD2-9440-5B857810F317.png)
+
+Enter your ID 
+
+
+Enter your phone number 
+
+
+Click on “Register”
