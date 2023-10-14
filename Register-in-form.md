@@ -20,7 +20,7 @@ Enter your name
 ![Name](https://github.com/G12Superior/Superior/blob/1e1f24e0e50c120749bf04706c90913b4bb54004/B40F9A03-0730-4AD2-9440-5B857810F317.png)
 
 Enter your ID 
-![ID](https://github.com/G12Superior/Superior/blob/f3fea9ca5522e38f7db6e9a90efe5e1402224d18/B396F65D-CE91-4523-9AD6-A1EC1615E94C.png)
+![Id](https://github.com/G12Superior/Superior/blob/c61cd877ff2b6205aed809de83f122be45b11b14/29D7EAAD-AEAE-4775-A01B-94CB7676245C.png)
 
 Enter your phone number 
 ![Phone number ](https://github.com/G12Superior/Superior/blob/f3fea9ca5522e38f7db6e9a90efe5e1402224d18/8933E2AC-A0C9-4C8B-82E4-8677B115C49E.png)
