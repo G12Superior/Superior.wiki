@@ -10,7 +10,7 @@ The Superior website allows you to:
 
 ## Example 
 
-This page allow the user to post an advertisement:
+This page allows the user to post an advertisement:
 
 ![image](https://github.com/G12Superior/Superior/blob/main/91D9EA6F-3A34-4644-88AF-E297D8C0FEA6.jpeg)
 
