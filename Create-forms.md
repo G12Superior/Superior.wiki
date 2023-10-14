@@ -14,4 +14,6 @@ You have to be a supervisor in Umm Al-Qura University
 
 **Result:**
 
+Once you add and post your course form, it becomes visible to everyone on the website.
+
 **Example:**
