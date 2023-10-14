@@ -1,8 +1,14 @@
 **Summary:**
 
+This page provides you with the opportunity to learn how to create form on the website.
+
 **Prerequisites:**
 
 **Steps:**
+
+1. Open create from page.
+2. Fill out the required data in the course form ( course name , course description , Course presenter, day and date, hall)
+3. Click on “send”
 
 **Result:**
 
