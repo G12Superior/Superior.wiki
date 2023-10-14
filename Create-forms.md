@@ -4,10 +4,12 @@ This page provides you with the opportunity to learn how to create form on the w
 
 **Prerequisites:**
 
+You have to be a supervisor in Umm Al-Qura University
+
 **Steps:**
 
 1. Open create from page.
-2. Fill out the required data in the course form ( course name , course description , Course presenter, day and date, hall)
+2. Fill out the required data in the course form ( course name, course description, Course presenter, day and date, hall). 
 3. Click on “send”
 
 **Result:**
