@@ -29,11 +29,11 @@ Once you add and post your advertisement, it becomes visible to everyone on the 
 ![](https://github.com/G12Superior/Superior/blob/main/A5999A21-C069-41A9-9326-629A54AD0A80.png)
 
 
-1. You have to choose the type of advertisement that you want from the list.
+1. You have to choose the type of advertisement **(نوع الإعلان)** that you want from the list.
 ![](https://github.com/G12Superior/Superior/blob/main/B604038A-8069-4835-B101-F32E47D88158.png)
 
 
-1. Upload an image
+1. Upload an image **( إدراج صورة )**
 ![](https://github.com/G12Superior/Superior/blob/main/03C50A3E-FB95-4048-98CB-41DCE73CB47F.png)
 
 
