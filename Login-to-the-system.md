@@ -20,3 +20,6 @@ Now that you have entered the system, you can use it as you wish.
 
 ## Example 
 
+1. Enter the login page.
+ 
+
