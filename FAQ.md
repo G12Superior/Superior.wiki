@@ -1,3 +1,5 @@
+## summary
+
 The goal of this page is to answer frequently asked questions
 
 ## Can students post advertisements?
