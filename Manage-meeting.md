@@ -4,11 +4,15 @@ This page provides you with the opportunity to learn the steps involved in manag
 
 ## Prerequisites
 
-You should be a **student** or **supervisor** in Umm Al-Qura University
+You should be a **student** or **supervisor** in Umm Al-Qura University.
 
 ## Steps
 
-After you access the website, go to the "**Services**" page and click on "**Manage Meeting**" Then, post the information for your meeting and notify about the meeting. Don't forget to create a summary and share it to grab members’ attention.
+1. Go to the "**Services**" page.
+2. Click on "**Manage Meeting**".
+3. Post the information for your meeting.
+4. Notify about the meeting.
+5. Create a summary and share it to grab members’ attention.
 
 ## Results
 
