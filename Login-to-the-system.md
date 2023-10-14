@@ -3,7 +3,7 @@ As a **student** or **supervisor** in Umm Al-Qura University, you are able to lo
 
 ## Prerequisites
 
-You should be a **student** or **supervisor** in Umm Al-Qura University.
+You must be a **student** or **supervisor** in Umm Al-Qura University.
 
 ## Steps
 1. Enter the login page.
