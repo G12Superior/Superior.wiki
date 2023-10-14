@@ -25,4 +25,4 @@ Enter your ID
 Enter your phone number 
 ![Phone number ](https://github.com/G12Superior/Superior/blob/f3fea9ca5522e38f7db6e9a90efe5e1402224d18/8933E2AC-A0C9-4C8B-82E4-8677B115C49E.png)
 
-Click on “Register”
+Click on “Register”**![Register button ](https://github.com/G12Superior/Superior/blob/f3fea9ca5522e38f7db6e9a90efe5e1402224d18/2C20988C-BC37-4956-9F88-B1A2B1256587.png)**
