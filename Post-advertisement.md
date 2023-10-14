@@ -8,8 +8,7 @@ You should be a **student** or **supervisor** in Umm Al-Qura University.
 
 ## Steps 
 
-1. Go to the "**Services**" page.
-2. Click on the "**add advertisement**" page.
+1. Click on the "**add advertisement**" page.
 3. Choose the type of advertisement you want.
 4. If the advertisement is for a journey or course : 
    1. Create a form.
@@ -26,11 +25,15 @@ Once you add and post your advertisement, it becomes visible to everyone on the 
 
 ## Example
 
-![](https://github.com/G12Superior/Superior/blob/main/IMG_4135.jpeg)
+1. Click on the **add advertisement** **(إضافة إعلان)** page.
+![](https://github.com/G12Superior/Superior/blob/main/A5999A21-C069-41A9-9326-629A54AD0A80.png)
 
 
-![](https://github.com/G12Superior/Superior/blob/main/EB7FB59C-F76B-4122-B66A-2B93C4B1E179.png)
+1. You have to choose the type of advertisement that you want from the list.
+![](https://github.com/G12Superior/Superior/blob/main/B604038A-8069-4835-B101-F32E47D88158.png)
 
 
-![](https://github.com/G12Superior/Superior/blob/main/210622A0-CB90-4473-95CA-5FD51BE779BB.png)
+1. Upload an image
+![](https://github.com/G12Superior/Superior/blob/main/03C50A3E-FB95-4048-98CB-41DCE73CB47F.png)
+
 
