@@ -7,7 +7,7 @@ Most likely you are superior with a new membership. [Contact support](mailto:hdf
  Make sure the image is in png or jpeg format
 
 ## The edits I make on my page are not saved
-* Click on the auto-save icon or 
+* Click on the auto-save icon 
 * It may be a connection problem if you are using a cellular network. Use Wi-Fi
 
 ##  I cannot write in chat
