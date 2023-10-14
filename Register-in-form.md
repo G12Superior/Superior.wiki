@@ -23,6 +23,6 @@ Enter your ID
 ![ID](https://github.com/G12Superior/Superior/blob/f3fea9ca5522e38f7db6e9a90efe5e1402224d18/B396F65D-CE91-4523-9AD6-A1EC1615E94C.png)
 
 Enter your phone number 
-
+![Phone number ](https://github.com/G12Superior/Superior/blob/f3fea9ca5522e38f7db6e9a90efe5e1402224d18/8933E2AC-A0C9-4C8B-82E4-8677B115C49E.png)
 
 Click on “Register”
