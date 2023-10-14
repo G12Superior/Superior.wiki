@@ -13,4 +13,5 @@ Most likely you are superior with a new membership. [Contact support](mailto:hdf
 
 ##  I cannot write in chat
 * Make sure that your account has not been banned 
+
 *if you are not, due to the large number of messages, some members are temporarily frozen. For more details, [click here.](#)
