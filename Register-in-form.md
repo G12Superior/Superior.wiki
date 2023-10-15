@@ -5,9 +5,10 @@ In this page, there is an explanation of how to register for a course
 You have to be student in Umm Al-Qura University
 
 ## **Steps:**
-1. Choose the course you want to register for
-2. Fill out the required data in the course form ( student name , student ID , phone number) 
-3. Click on “Register”
+1. Open Register in form page
+2. Choose the course you want to register for
+3. Fill out the required data in the course form ( student name , student ID , phone number) 
+4. Click on “Register”
 
 ## **Result:**
 If you have the course form and attend it, you will be sent a certificate
