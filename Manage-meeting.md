@@ -4,7 +4,7 @@ This page provides you with the opportunity to learn the steps involved in manag
 
 ## Prerequisites
 
-You should be a **student** or **supervisor** in Umm Al-Qura University.
+You must be a **supervisor** in Umm Al-Qura University.
 
 ## Steps
 
@@ -18,4 +18,3 @@ You should be a **student** or **supervisor** in Umm Al-Qura University.
 
 Once you share the meeting on the website, everyone can see it and attend.
 
-## Example
