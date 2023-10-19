@@ -34,7 +34,7 @@ You must be a **supervisor** at Umm Al-Qura University.
      
 ## Result
 
-Now that you have entered the system, you can use it as you wish.
+You will always be able to perform all operations: creating, editing, and viewing pages, with ease and simplicity.
 
 ## Example
 
