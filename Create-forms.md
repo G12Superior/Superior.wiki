@@ -28,7 +28,7 @@ insert Course presenter(مقدم الدورة)
  
 Select the day and date of the course(اليوم والتاريخ)
 
-Insert the classroom of the course(اليوم والتاريخ)
+Insert the classroom of the course(قاعة)
 
 Finally, click on “send” button 
 
