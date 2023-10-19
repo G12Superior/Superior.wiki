@@ -38,7 +38,7 @@ Suppose you want to add an advertisement for a meeting, then..
 ![](https://github.com/G12Superior/Superior/blob/main/نسخة%20من%20Your%20paragraph%20text%20-%202.png)
 
 
-3.  Click on **( إدراج صورة )** and upload the image
+3.  Click on **Inserting an image** **( إدراج صورة )** and upload the image
 
 ![](https://github.com/G12Superior/Superior/blob/main/نسخة%20من%20Your%20paragraph%20text%20-%203.png)
 
