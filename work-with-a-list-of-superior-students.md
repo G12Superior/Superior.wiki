@@ -13,8 +13,8 @@ You must be a **supervisor** at Umm Al-Qura University.
 2.  **If you already have a list then you can :**
   *   Update the list :
       1. Click on the (Update the list) option
-     2.  check the GPA ( Grade point average ) for each student 
-     3.  add a superior student to the list
+      2.  check the GPA ( Grade point average ) for each student 
+      3.  add a superior student to the list
 
   *   Show the list : 
       1. Click on Show the list and the list will appear.
