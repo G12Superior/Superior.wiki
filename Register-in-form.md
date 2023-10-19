@@ -26,7 +26,7 @@ insert your ID
  
 insert your phone number 
 
-Finally, click on “Register”
+Finally, click on “Register” button 
 
 
 Done!
