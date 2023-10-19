@@ -7,7 +7,7 @@ This page provides you with the opportunity to learn how to communicate with oth
 You must be a **student** or **supervisor** in Umm Al-Qura University.
 
 ## Steps
-1. Click on the **”communication”** (التواصل) option on the top of page.
+1. Click on the **”communication”** option on the top of page.
 1. Choose the chat you want by clicking on the user’s name.
 1. Start chatting with the other person.
 
