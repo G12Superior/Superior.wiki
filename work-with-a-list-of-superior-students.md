@@ -4,24 +4,24 @@ This page provides you with the opportunity to learn how to execute all the oper
 
 ## Prerequisites
 
-* You must be a **supervisor** in Umm Al-Qura University.
+* You must be a **supervisor** at Umm Al-Qura University.
 
 * You must login to the system. To learn how [click here](https://github.com/G12Superior/Superior/wiki/Login-to-the-system).
 
 ## Steps 
 
- 1. click on the superior students's list option
+ 1. click on the “**superior students's list**” option. 
 2.  **If you already have a list then you can :**
   *   Update the list :
-      1. Click on the “**Update the list**” option
-       2.  check the GPA (Grade point average) for each student 
-        3.  add a superior student to the list
+      1. Click on the “**Update the list**” option. 
+       2.  check the GPA (Grade point average) for each student.   
+        3.  add a superior student to the list.
 
   *   Show the list : 
       1. Click on “**Show the list**” and the list will appear.
 
   **If you don’t have a list of superior students:**
-1. Click on “**create a list**”. 
+1. Click on “**Create a list**”. 
 2. Show the list.
 
 
@@ -30,6 +30,21 @@ You will be able to handle all operations related to the list of superior studen
 
 ## Example
 
+1. Open the page by clicking on “**Superior students’s list**” **( قائمة الطالبات المتفوقات )** option.
+
+![](https://github.com/G12Superior/Superior/blob/main/DE1F6010-F12E-40B0-A97B-6426A5FFD5C6.png)
+
+2. Click on “**create a list**” **( إنشاء قائمة جديدة )** to generate a new superior students’s list.
+
+![](https://github.com/G12Superior/Superior/blob/main/42EB5A4B-211E-4EF1-B114-FA36BA87D132.png)
+
+3. Click on “**Update the list**” **( تحديث القائمة )** to insert a new superior student.
+
+![](https://github.com/G12Superior/Superior/blob/main/24447FEB-CDF9-4E5B-8985-B54C391B7CF0.png)
+
+4. Click on “**Show the list**” **( عرض القائمة )** to display the list.
+
+![](https://github.com/G12Superior/Superior/blob/main/D9046053-1AAD-4025-87E8-28B316DB8DBF.png)
 
 
 
