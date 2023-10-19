@@ -1,5 +1,6 @@
 ## Summary
-As a **student** or **supervisor** in Umm Al-Qura University, you are able to login to the superiority unit system. Follow the below steps to login successfully.
+
+This page provides you with the opportunity to learn how to login to the system successfully.
 
 ## Prerequisites
 
