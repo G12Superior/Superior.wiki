@@ -4,7 +4,7 @@ This page provides you with the opportunity to learn how to create forms on the 
 
 ## **Prerequisites:**
 
-You have to be a supervisor in Umm Al-Qura University.
+You must be a supervisor in Umm Al-Qura University.
 
 ## **Steps:**
 
