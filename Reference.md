@@ -22,6 +22,7 @@ ___
 ___
  
 > You must use...
+
 Suitable format for sharing images as PNJ and JPEG
 
 ___
