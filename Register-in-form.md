@@ -20,13 +20,13 @@ The Create Form page should open
 
 Suppose you choose Kaizen course "دورة الكايزن", this page will appear on the screen
 
-now, insert your name
+now, insert your name(اسم الطالبة)
 
-insert your ID number 
+insert your ID number(الرقم الجامعي)
  
-insert your phone number 
+insert your phone number(رقم الجوال)
 
-Finally, click on “Register” button 
+Finally, click on “Register”(تسجيل) button
 
 
 Done!
