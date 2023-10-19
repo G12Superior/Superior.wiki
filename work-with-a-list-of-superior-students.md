@@ -1,6 +1,6 @@
 ## Summary 
 
-This page provides you with the opportunity to learn how to execute all the operation in the superior students list page.
+This page provides you with the opportunity to learn how to execute all the operations in the superior students list page.
 
 ## Prerequisites
 
