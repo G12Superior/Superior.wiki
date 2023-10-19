@@ -12,7 +12,7 @@ You must be a **student** or **supervisor** in Umm Al-Qura University.
 1. Start chatting with the other person.
 
 
-## Result
+## Expected result
 
 The person you sent a message to, will receive it. 
 
