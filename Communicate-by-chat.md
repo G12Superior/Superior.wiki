@@ -7,7 +7,7 @@ In this page we will explain to you how to communicate with other students/super
 You must be a **student** or **supervisor** in Umm Al-Qura University.
 
 ## Steps
-1. Click on the **”communicate”** (التواصل) option on the top of page.
+1. Click on the **”communication”** (التواصل) option on the top of page.
 1. Choose the chat you want by clicking on the user’s name.
 1. Start chatting with the other person.
 
@@ -20,13 +20,13 @@ The person you sent a message to, will receive it.
 
 Sending a message to wejdan:
 
-1. Click on the **”communicate”** (التواصل) option.
+1. Click on the **”communication”** (التواصل) option.
 
-![](https://github.com/G12Superior/Superior/blob/main/7C0A0E1D-7920-434A-90A0-0241566859BA.png)
+![](https://github.com/G12Superior/Superior/blob/main/B37B99CB-3F99-4EE1-AFEA-2D4086111C00.png)
 
 2. Choose wejdan’s box to send a message.
 
-![](https://github.com/G12Superior/Superior/blob/main/5A703480-3796-4D51-A1AE-926560B697A6.png)
+![](https://github.com/G12Superior/Superior/blob/main/D5D00C4B-D456-48D2-96B2-A9CD6F9AEB13.png)
 
 3. begin to write your message.
 
