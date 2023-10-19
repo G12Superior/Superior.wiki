@@ -20,15 +20,15 @@ Once you add and post your course form, it becomes visible to everyone on the we
 
 The Create Form page should open 
 
-Suppose you choose Kaizen course "دورة الكايزن", this page will appear on the screen
+Suppose that you will present a course called the Kaizen Course "دورة الكايزن", then you must insert its name in the required field
 
-now, insert your name
+now, insert course description
 
-insert your ID 
+insert Course presenter
  
-insert your phone number 
+insert the day and date of the course 
 
-Finally, click on “Register”
+Finally, click on “send” button 
 
 
 Done!
