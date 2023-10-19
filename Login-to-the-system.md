@@ -24,18 +24,20 @@ Now that you have entered the system, you can use it as you wish.
 1. Click on the **”login”** (تسجيل الدخول) option.
 
 
-![image](https://github.com/G12Superior/Superior/blob/main/78DE53A5-89FB-49EA-8026-083EF25A0BBC.png)
-
-2. Fill in your **username** (اسم المستخدم) and **password** (كلمة المرور) information.
+![](https://github.com/G12Superior/Superior/blob/main/F6415FC3-9003-4743-97C3-D8459568CD17.jpeg)
 
 
-![image](https://github.com/G12Superior/Superior/blob/main/E53B221D-B187-4613-B7F1-DE4BF01F2392.png)
+2. Insert your **username** (اسم المستخدم) and **password** (كلمة المرور) information.
+
+
+![](https://github.com/G12Superior/Superior/blob/main/920EB787-5B1F-4F7E-8DD1-89047837E34F.jpeg)
 
 
 3. Click the **”login”** button.
 
 
-![](https://github.com/G12Superior/Superior/blob/main/1B7C40F5-9F5D-4B20-895E-53B7DC297771.png)
+![](https://github.com/G12Superior/Superior/blob/main/FD20EBC0-1109-47DF-9045-D7A5E8801EB3.jpeg)
+
 
  
 
