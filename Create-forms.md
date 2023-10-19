@@ -9,7 +9,7 @@ You must be a supervisor in Umm Al-Qura University.
 ## **Steps:**
 
 1. Open create from page.
-2. Fill out the required data in the course form ( course name, course description, Course presenter, day and date, hall). 
+2. Fill out the required data in the course form ( course name, course description, Course presenter, day and date, classroom). 
 3. Click on “send”.
 
 ## **Result:**
@@ -22,11 +22,13 @@ The Create Form page should open
 
 Suppose that you will present a course called the Kaizen Course "دورة الكايزن", then you must insert its name in the required field
 
-now, insert course description
+Now, insert course description
 
 insert Course presenter
  
-insert the day and date of the course 
+Select the day and date of the course
+
+Insert the classroom of the course 
 
 Finally, click on “send” button 
 
