@@ -4,7 +4,7 @@ This page provides you with the opportunity to learn how to add and post adverti
 
 ## Prerequisites
 
-You should be a **student** or **supervisor** in Umm Al-Qura University.
+You must be a **supervisor** in Umm Al-Qura University.
 
 ## Steps 
 
@@ -12,6 +12,7 @@ You should be a **student** or **supervisor** in Umm Al-Qura University.
 3. Choose the type of advertisement you want.
 4. If the advertisement is for a journey or course : 
    1. Create a form.
+      >If you want to know how to create a form [click here](https://github.com/G12Superior/Superior/wiki/Create-forms)
    2. Insert the form link with the advertisement.
 
 If not :
@@ -19,7 +20,7 @@ Just post your advertisement.
 
 5. Add image that represents the advertisement.
 
-## Result
+## Expected result
 
 Once you add and post your advertisement, it becomes visible to everyone on the website.
 
