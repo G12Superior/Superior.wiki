@@ -1,5 +1,5 @@
 ## **Summary:**
-In this page, there is an explanation of how to register for a course.
+This page provides you with the opportunity to learn how to register for a courses on the website.
 
 ## **Prerequisites:**
 You must be a student in Umm Al-Qura University.
