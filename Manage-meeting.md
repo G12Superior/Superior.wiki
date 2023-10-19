@@ -4,7 +4,7 @@ This page provides you with the opportunity to learn the steps involved in manag
 
 ## Prerequisites
 
-You must be a **supervisor** in Umm Al-Qura University.
+You must be a **supervisor** at Umm Al-Qura University.
 
 ## Steps
 
@@ -14,7 +14,7 @@ You must be a **supervisor** in Umm Al-Qura University.
 4. Notify about the meeting.
 5. Create a summary and share it to grab members’ attention.
 
-## Results
+## Expected results
 
 Once you share the meeting on the website, everyone can see it and attend.
 
