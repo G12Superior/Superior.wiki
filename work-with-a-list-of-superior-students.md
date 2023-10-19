@@ -15,7 +15,7 @@ This page provides you with the opportunity to learn how to execute all the oper
   *   Update the list :
       1. Click on the “**Update the list**” option. 
        2.  check the GPA (Grade point average) for each student.   
-        3.  add a superior student to the list.
+        3.  add the superior student to the list.
 
   *   Show the list : 
       1. Click on “**Show the list**” and the list will appear.
