@@ -22,7 +22,7 @@ Suppose you choose Kaizen course "دورة الكايزن", this page will appea
 
 now, insert your name
 
-insert your ID 
+insert your ID number 
  
 insert your phone number 
 
