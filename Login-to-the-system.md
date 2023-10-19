@@ -6,7 +6,8 @@ As a **student** or **supervisor** in Umm Al-Qura University, you are able to lo
 You must be a **student** or **supervisor** in Umm Al-Qura University.
 
 ## Steps
-1. Enter the login page.
+
+1. Click on the **”login”** (تسجيل الدخول) option on the top of page.
 1. Fill in your username and password (same as Umm Al-Qura University information).
     > If you forgot your password, click **Did you forget your password** button.
 
@@ -20,7 +21,7 @@ Now that you have entered the system, you can use it as you wish.
 
 ## Example 
 
-1. Enter the login page.
+1. Click on the **”login”** (تسجيل الدخول) option.
 
 
 ![image](https://github.com/G12Superior/Superior/blob/main/78DE53A5-89FB-49EA-8026-083EF25A0BBC.png)
