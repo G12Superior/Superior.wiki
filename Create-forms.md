@@ -18,17 +18,17 @@ Once you add and post your course form, it becomes visible to everyone on the we
 
 ## **Example:**
 
-The Create Form page should open 
+The Create Form page(إنشاء نموذج) should open 
 
 Suppose that you will present a course called the Kaizen Course "دورة الكايزن", then you must insert its name in the required field
 
-Now, insert course description
+Now, insert course description(وصف الدورة)
 
-insert Course presenter
+insert Course presenter(مقدم الدورة)
  
-Select the day and date of the course
+Select the day and date of the course(اليوم والتاريخ)
 
-Insert the classroom of the course 
+Insert the classroom of the course(اليوم والتاريخ)
 
 Finally, click on “send” button 
 
