@@ -4,7 +4,9 @@ This page provides you with the opportunity to learn how to execute all the oper
 
 ## Prerequisites
 
-You must be a **supervisor** at Umm Al-Qura University.
+* You must be a **supervisor** in Umm Al-Qura University.
+
+* You must login to the system. To learn how [click here](https://github.com/G12Superior/Superior/wiki/Login-to-the-system).
 
 ## Steps 
 
