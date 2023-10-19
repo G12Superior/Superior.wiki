@@ -16,7 +16,7 @@ You must be a **student** or **supervisor** in Umm Al-Qura University.
 1. You should click **”Remember me”** button if you want to save your login information.
 1. Click the **”login”** button.
 
-## Result
+## Expected result
 
 Now that you have entered the system, you can use it as you wish.
 
