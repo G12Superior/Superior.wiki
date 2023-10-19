@@ -12,7 +12,7 @@ You must be a **student** or **supervisor** in Umm Al-Qura University.
 1. Fill in your username and password (same as Umm Al-Qura University information).
     > If you forgot your password, click **Did you forget your password** button.
 
-    > To help you get back your password [click here](https://github.com/G12Superior/Superior/wiki/FAQ)
+    > To help you get back your password [click here](https://github.com/G12Superior/Superior/wiki/FAQ).
 1. You should click **”Remember me”** button if you want to save your login information.
 1. Click the **”login”** button.
 
