@@ -17,3 +17,18 @@ You must be a supervisor in Umm Al-Qura University.
 Once you add and post your course form, it becomes visible to everyone on the website.
 
 ## **Example:**
+
+The Create Form page should open 
+
+Suppose you choose Kaizen course "دورة الكايزن", this page will appear on the screen
+
+now, insert your name
+
+insert your ID 
+ 
+insert your phone number 
+
+Finally, click on “Register”
+
+
+Done!
