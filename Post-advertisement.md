@@ -29,16 +29,16 @@ Once you add and post your advertisement, it becomes visible to everyone on the 
 
 1. Click on the **add advertisement** **(إضافة إعلان)** page.
 
-![](https://github.com/G12Superior/Superior/blob/main/A5999A21-C069-41A9-9326-629A54AD0A80.png)
+![](https://github.com/G12Superior/Superior/blob/main/نسخة%20من%20Your%20paragraph%20text%20-%201.png)
 
 
 2. You have to choose the type of advertisement **(نوع الإعلان)** that you want from the list.
 
-![](https://github.com/G12Superior/Superior/blob/main/B604038A-8069-4835-B101-F32E47D88158.png)
+![](https://github.com/G12Superior/Superior/blob/main/نسخة%20من%20Your%20paragraph%20text%20-%202.png)
 
 
 3.  Click on **( إدراج صورة )** and upload the image
 
-![](https://github.com/G12Superior/Superior/blob/main/03C50A3E-FB95-4048-98CB-41DCE73CB47F.png)
+![](https://github.com/G12Superior/Superior/blob/main/نسخة%20من%20Your%20paragraph%20text%20-%203.png)
 
 
