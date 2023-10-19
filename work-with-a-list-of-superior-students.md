@@ -10,7 +10,7 @@ This page provides you with the opportunity to learn how to execute all the oper
 
 ## Steps 
 
- 1. click on the superior student's list option
+ 1. click on the superior students's list option
 2.  **If you already have a list then you can :**
   *   Update the list :
       1. Click on the “**Update the list**” option
