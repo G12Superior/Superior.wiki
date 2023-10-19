@@ -2,7 +2,10 @@
 This page provides you with the opportunity to learn how to register for a courses on the website.
 
 ## **Prerequisites:**
-You must be a student in Umm Al-Qura University.
+
+* You must be a **student** in Umm Al-Qura University.
+
+* You must login to the system. To learn how [click here](https://github.com/G12Superior/Superior/wiki/Login-to-the-system).
 
 ## **Steps:**
 1. Open create form page.
