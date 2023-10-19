@@ -16,9 +16,22 @@ You must be a **supervisor** at Umm Al-Qura University.
  * "Edit personal page" (تعديل الصفحة الشخصية)
  * "View the students' pages" (عرض صفحات الطالبات)
 5. Click on the operation you want
-6.  
+
+> "Create a personal page" (انشاء صفحة شخصية)
+
+       Add the content you want
+
+>   "Edit personal page" (تعديل الصفحة الشخصية)
+
+     Change the content and add new one
+
+> "View the students' pages" (عرض صفحات الطالبات)
+
+     * View student pages and shared content
+     * Delete inappropriate content
 
 
+     
 ## Result
 
 Now that you have entered the system, you can use it as you wish.
