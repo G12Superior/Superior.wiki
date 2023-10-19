@@ -2,7 +2,7 @@
 The goal of this page is to explain solutions to common problems that users encounter
 
 ##  I cannot add a superior student to the list
-Most likely you are superior with a new membership. [Contact support](mailto:hdfiggjgj@gmail.com) to solve the problem 
+Most likely you are superior with a new membership. [Contact support](mailto:SupportTeam@gmail.com) to solve the problem 
 
 ##  The advertisement or course image does not appear
  Make sure the image is in png or jpeg format
