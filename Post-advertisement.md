@@ -12,6 +12,7 @@ You must be a **supervisor** in Umm Al-Qura University.
 3. Choose the type of advertisement you want.
 4. If the advertisement is for a journey or course : 
    1. Create a form.
+
       >If you want to know how to create a form [click here](https://github.com/G12Superior/Superior/wiki/Create-forms)
    2. Insert the form link with the advertisement.
 
