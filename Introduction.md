@@ -9,9 +9,4 @@ The Superior website allows you to:
 
 ## Example 
 
-<div align="middle">
-<a href="https://youtu.be/D6visCgzntQ?si=8RJGQPRpIUDpdxJv">
-<img src="https://youtu.be/D6visCgzntQ?si=8RJGQPRpIUDpdxJv/0.jpg" style="width:100%;">
-</a> </div>
-
 [![Video Thumbnail](https://img.youtube.com/vi/D6visCgzntQ/0.jpg)](https://www.youtube.com/watch?v=D6visCgzntQ)
