@@ -1,6 +1,6 @@
 ## Summary 
 
-In this page we will explain to you how to communicate with other students/supervisors using the chat.
+This page provides you with the opportunity to learn how to communicate with other students/supervisors using the chat.
 
 ## Prerequisites 
 
