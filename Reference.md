@@ -13,12 +13,23 @@ ___
 * Managing meetings
 * Communication between supervisors and students
 * Share useful courses and journeys
-    * Create a form for the journey or course and then send it
+    * Fill out the course application
     * It will be approved or rejected
-    * If it is approved, you can publish an advertisement for it
+    * Create a form for the journey or course and then send it
+    * post an advertisement for it
     * Then students can register in the form
     * Send notifications to inform them of acceptance
 ___
+ 
+> You must use...
+Suitable format for sharing images as PNJ and JPEG
+
+___
+
+> Tips for problems you may encounter...
+
+___
+
 
 
 
