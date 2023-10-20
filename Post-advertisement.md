@@ -37,15 +37,14 @@ Once you add and post your advertisement, it becomes visible to everyone on the 
 
 2. You have to choose the type of advertisement **(نوع الإعلان)** that you want from the list.
 
-Suppose you want to add an advertisement for a meeting, then :
-
 ![](https://github.com/G12Superior/Superior/blob/main/نسخة%20من%20Your%20paragraph%20text%20-%202.png)
 
 
 3.  Click on **Inserting an image** **( إدراج صورة )** and upload the image. 
 
-![](https://github.com/G12Superior/Superior/blob/main/نسخة%20من%20Your%20paragraph%20text%20-%203.png)
+Suppose you want to add an advertisement for a meeting, then you have to choose meeting option, then upload an image that describe your meeting. 
 
+![](https://github.com/G12Superior/Superior/blob/main/11AF27E9-B8E4-4C55-8778-13C4E7FB534E.png)
 
 
 
