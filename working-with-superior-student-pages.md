@@ -6,12 +6,12 @@ On this page, there is an explanation of how to perform operations on student pa
 
 * You must be a **supervisor** at Umm Al-Qura University.
 
-* You must login to the system. To learn how [click here](https://github.com/G12Superior/Superior/wiki/Login-to-the-system).
+* You must log into the system. To learn how [click here](https://github.com/G12Superior/Superior/wiki/Login-to-the-system).
 
 ## Steps
 
 1. Click on the "**Services**" option at the top of the page.
-2. Open the page by clicking on **"Personal pages"** option.
+2. Open the page by clicking on the **"Personal pages"** option.
 
  **If you already have a page:**
 
