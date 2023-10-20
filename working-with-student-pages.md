@@ -10,8 +10,8 @@ On this page, there is an explanation of how to perform operations on student pa
 
 ## Steps
 
-1. Click on "Services".
-2. Click on "Supervisor services". 
+1. Click on the "**Services**" option.
+2. click on the “**superior students's list**” option. 
 3. Click on "Personal pages". 
 4. The operations you can perform will appear.
  * "Create a personal page".
@@ -25,7 +25,7 @@ On this page, there is an explanation of how to perform operations on student pa
 
 >    Edit personal page.
 
-     Change the content and add new one.
+     Change the content and add a new one.
 
 >  View the students' pages. 
 
