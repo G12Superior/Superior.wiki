@@ -8,6 +8,7 @@ We are a team of female students enrolled at Umm Al-Qura University, specializin
 
 ***
 
+![Icon Description](icon-image.png)
 
 | Name | account |
 |--- | ---|
