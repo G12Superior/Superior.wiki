@@ -40,7 +40,7 @@ Once you add and post your advertisement, it becomes visible to everyone on the 
 ![](https://github.com/G12Superior/Superior/blob/main/نسخة%20من%20Your%20paragraph%20text%20-%202.png)
 
 
-3.  Click on **Inserting an image** ( إدراج صورة ) and upload the image. 
+3.  Click on **Inserting an image** (إدراج صورة) and upload the image. 
 
 Suppose you want to add an advertisement for a meeting, then you have to choose the meeting option, then upload an image that describes your meeting. 
 
