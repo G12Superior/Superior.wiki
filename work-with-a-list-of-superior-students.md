@@ -10,8 +10,9 @@ This page provides you with the opportunity to learn how to execute all the oper
 
 ## Steps 
 
- 1. click on the “**superior students's list**” option. 
-2. 
+ 1. click on the “**Services**” option on the top of the page. 
+ 2. Open the page by clicking on “**Superior students’s list**” option
+ 3. 
 
    **If you already have a list then you can:**
   *   Update the list :
