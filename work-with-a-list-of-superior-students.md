@@ -35,19 +35,19 @@ You will be able to handle all operations related to the list of superior studen
 
 ## Example
 
-1. Open the page by clicking on “**Superior students’s list**” **( قائمة الطالبات المتفوقات )** option.
+1. Open the page by clicking on “**Superior students list**” ( قائمة الطالبات المتفوقات ) option.
 
 ![](https://github.com/G12Superior/Superior/blob/main/DE1F6010-F12E-40B0-A97B-6426A5FFD5C6.png)
 
-2. Click on “**create a list**” **( إنشاء قائمة جديدة )** to generate a new superior students’s list.
+2. Click on “**create a list**” ( إنشاء قائمة جديدة ) to generate a new superior students’s list.
 
 ![](https://github.com/G12Superior/Superior/blob/main/42EB5A4B-211E-4EF1-B114-FA36BA87D132.png)
 
-3. Click on “**Update the list**” **( تحديث القائمة )** to insert a new superior student.
+3. Click on “**Update the list**” ( تحديث القائمة ) to insert a new superior student.
 
 ![](https://github.com/G12Superior/Superior/blob/main/24447FEB-CDF9-4E5B-8985-B54C391B7CF0.png)
 
-4. Click on “**Show the list**” **( عرض القائمة )** to display the list.
+4. Click on “**Show the list**” ( عرض القائمة ) to display the list.
 
 ![](https://github.com/G12Superior/Superior/blob/main/D9046053-1AAD-4025-87E8-28B316DB8DBF.png)
 
