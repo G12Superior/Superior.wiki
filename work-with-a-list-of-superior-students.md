@@ -24,6 +24,7 @@ This page provides you with the opportunity to learn how to execute all the oper
 
    **If you don’t have a list of superior students then :**
    i. Click on “**Create a list**”. 
+
    ii. Show the list.
 
 
