@@ -8,7 +8,7 @@
 | 3 |  [Supervisors services](https://github.com/G12Superior/Superior/wiki/Supervisors-services)
 | 4 |  [Students services](https://github.com/G12Superior/Superior/wiki/Students-services)
 | 5 |  [Most frequent questions](https://github.com/G12Superior/Superior/wiki/FAQ)
-| 6 |  [Troubleshooting guide](https://github.com/G12Superior/Superior/wiki/Troubleshooting)
+| 6 |  [Reference guide](https://github.com/G12Superior/Superior/wiki/Troubleshooting)
 | 7 |  [About us]()
 
                              
