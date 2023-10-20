@@ -1,6 +1,6 @@
 # Meet the **teem**
 
-<img src=https://github.com/G12Superior/Superior/blob/0a4862d4505d11d0dcbaa125ae6e79c64c2a70c0/dcc4d149-5ea4-4ecb-aac2-82f4b216d1c9.jpeg alt="Image Description" width="100" height="70">
+<img src=https://github.com/G12Superior/Superior/blob/70fb722d94a1c81df59bc9bd09070b2db2a3af1d/0FCF9128-3C68-44D1-8646-48655D03C477.jpeg alt="Image Description" width="100" height="70">
 
 
 
