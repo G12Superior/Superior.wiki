@@ -34,7 +34,7 @@ On this page, there is an explanation of how to perform operations on student pa
 
 
      
-## Result
+## Expected result
 
 You will always be able to perform all operations: creating, editing, and viewing pages, with ease and simplicity.
 
