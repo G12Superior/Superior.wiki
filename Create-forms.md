@@ -33,6 +33,8 @@ Now, insert course description(وصف الدورة).
 ![Description ](https://github.com/G12Superior/Superior/blob/2595e930b4014a1ab7683db6df60ca4746f8e103/Your%20paragraph%20text%20-%209.png)
 
 insert Course presenter(مقدم الدورة).
+
+![Presenter](https://github.com/G12Superior/Superior/blob/2595e930b4014a1ab7683db6df60ca4746f8e103/Your%20paragraph%20text%20-%2010.png)
  
 Select the day and date of the course(اليوم والتاريخ).
 
