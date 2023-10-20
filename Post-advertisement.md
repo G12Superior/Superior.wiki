@@ -3,7 +3,6 @@ Page 9
 
 ***
 
-
 ## The goal of this page 
 
 This page provides you with the opportunity to learn how to add and post advertisements on the website.
@@ -21,7 +20,7 @@ This page provides you with the opportunity to learn how to add and post adverti
 4. If the advertisement is for a journey or course : 
    1. Create a form.
 
-      >If you want to know how to create a form [click here](https://github.com/G12Superior/Superior/wiki/Create-forms).
+      >If you want to know how to create a form [click here](https://github.com/G12Superior/Superior/wiki/Create-form).
    2. Insert the form link into its respective box.
 
 If not :
