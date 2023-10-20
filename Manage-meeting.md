@@ -6,12 +6,12 @@ This page provides you with the opportunity to learn the steps involved in manag
 
 * You must be a **supervisor** at Umm Al-Qura University.
 
-* You must login to the system. To learn how [click here](https://github.com/G12Superior/Superior/wiki/Login-to-the-system).
+* You must log into the system. To learn how [click here](https://github.com/G12Superior/Superior/wiki/Login-to-the-system).
 
 ## Steps
 
-1.  Click on "**Services**"  option on the top of the page.
-2.  Open the page by clicking on "**Manage Meeting**" option.
+1.  Click on the "**Services**"  option at the top of the page.
+2.  Open the page by clicking on the "**Manage Meeting**" option.
 3. Post the information for your meeting.
 4. Notify about the meeting.
 5. Create a summary and share it to grab members’ attention.
