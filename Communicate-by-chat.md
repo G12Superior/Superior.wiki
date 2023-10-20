@@ -1,4 +1,4 @@
-## Summary 
+## The goal of this page 
 
 This page provides you with the opportunity to learn how to communicate with other students or supervisors using the chat.
 
