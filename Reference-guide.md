@@ -41,7 +41,7 @@ ___
 ##  You must use...
 
 
-A suitable format for sharing images as PNG and JPEG. 
+A suitable format for sharing images like PNG and JPEG. 
 
 ___
 
@@ -49,7 +49,7 @@ ___
 
  > ***I cannot add a Supervisor student to the list***. 
 
-Most likely you are superior with a new membership. [Contact support team](mailto:support@gmail.com) to solve the problem   
+Most likely you are superior with a new membership. [Contact support team](mailto:support@gmail.com) to solve the problem.  
 
  > ***The advertisement or course image does not appear***. 
 
