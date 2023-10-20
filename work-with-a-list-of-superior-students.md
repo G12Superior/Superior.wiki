@@ -1,4 +1,4 @@
-## Summary 
+## The goal of this page 
 
 This page provides you with the opportunity to learn how to execute all the operations on the superior students' list page.
 
