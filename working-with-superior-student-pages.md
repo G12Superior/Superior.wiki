@@ -10,28 +10,28 @@ On this page, there is an explanation of how to perform operations on student pa
 
 ## Steps
 
-1. Click on the "**Services**" option on the top of the page.
-3. Open the page by clicking on **"Personal pages"** option. 
-4. The operations you can perform will appear.
- * "Create a personal page".
- * "Edit personal page". 
- * "View the students' pages". 
-5. Click on the operation you want. 
+1. Click on the "**Services**" option at the top of the page.
+2. Open the page by clicking on **"Personal pages"** option.
 
->  Create a personal page. 
+ **If you already have a page:**
 
-       Add the content you want.
+ * Edit personal page.
 
->    Edit personal page.
+     1. Change the content and add a new one.
 
-     Change the content and add a new one.
+* View the students' pages. 
 
->  View the students' pages. 
+     1. View student pages and shared content.
+     2. Delete inappropriate content.
 
-     . View student pages and shared content.
-     . Delete inappropriate content.
+  **If you don’t have a page then:**
+
+  i. Click on “**Create a personal page**”. 
+
+  ii. post content.
 
 
+   
      
 ## Expected result
 
