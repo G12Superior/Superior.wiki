@@ -39,8 +39,19 @@ You will always be able to perform all operations: creating, editing, and viewin
 
 ## Example
 
-1. Click on "Services" (الخدمات).
-2. Click on "Supervisor services" (خدمات المشرفين).
-3. Click on "Personal pages" (الصفحات الشخصية).
-4. "Create a personal page" (انشاء صفحة شخصية).
-5. Write what you want.
+## Example
+1. Open the page by clicking on “**Personal pages**” **( الصفحات الشخصية )** option.
+
+![]()
+
+2. Click on “**Create a personal page**” **( إنشاء صفحة شخصية )** to post content .
+
+![]()
+
+3. Click on “**Edit personal page**” **( تعديل الصفحة الشخصية )** to update the page.
+
+![]()
+
+4. Click on “**View the students' pages**” **( عرض صفحات الطالبات )** to display the page.
+
+![]()
