@@ -30,7 +30,7 @@
 | Page | Content |
 |--- | ---|
 | 1 | [Introduction](https://github.com/G12Superior/Superior/wiki/Introduction)
-| 2 | [General services](https://github.com/G12Superior/Superior/wiki/General-services)
+| 2 | [**General services**](https://github.com/G12Superior/Superior/wiki/General-services)
 | 3 |   Login to the system
 | 4 |   Communicate by chat
 | 5 | [Supervisors services](https://github.com/G12Superior/Superior/wiki/Supervisors-services)
