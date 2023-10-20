@@ -12,7 +12,7 @@ This page provides you with the opportunity to learn how to create forms on the 
 1. Click on **”Services"** option on the top of page.
 2. Open the page by clicking on **"Create Form"** option.
 3. Fill out the required data in the course form ( course name, course description, Course presenter, day and date, classroom). 
-4. Click on “send”.
+4. Click on **“Send”**.
 
 ## Expected result
 
