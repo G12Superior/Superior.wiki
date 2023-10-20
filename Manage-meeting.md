@@ -14,7 +14,7 @@ This page provides you with the opportunity to learn the steps involved in manag
 2.  Open the page by clicking on the "**Manage Meeting**" option.
 3. Post the information for your meeting.
 4. Notify about the meeting.
-5. Create a summary and share it to grab members’ attention.
+5. Create a summary and share it to grab member’s attention.
 
 ## Expected results
 
