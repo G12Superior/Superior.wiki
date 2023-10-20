@@ -1,4 +1,5 @@
 ## The goal of this page 
+
 This page provides you with the opportunity to learn how to register for a course on the website.
 
 ## Prerequisites
@@ -12,13 +13,13 @@ This page provides you with the opportunity to learn how to register for a cours
 2. Open the page by clicking on the **"Create Form"** option.
 3. Choose the course you want to register for.
 4. Fill out the required data in the course form ( student name, student ID, phone number).
-5. Click on “Register”.
+5. Click on **“Register”**.
 
 ## Expected result
+
 If you have the course form and attend it, you will be sent a certificate.
 
 ## Example
-
 
 1. Open the page by clicking on **"Create Form"** (إنشاء نموذج) option.
 
