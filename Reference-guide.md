@@ -12,7 +12,7 @@ ___
 ___
 
 
-##  Elements of interface
+##  Elements of interface...
 
  ![](https://github.com/G12Superior/Superior/blob/main/IMG_1811.jpeg)
 ___
