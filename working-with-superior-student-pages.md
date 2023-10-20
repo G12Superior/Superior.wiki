@@ -37,7 +37,6 @@ On this page, there is an explanation of how to perform operations on student pa
 
 You will always be able to perform all operations: creating, editing, and viewing pages, with ease and simplicity.
 
-## Example
 
 ## Example
 1. Open the page by clicking on “**Personal pages**” **( الصفحات الشخصية )** option.
