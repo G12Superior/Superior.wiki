@@ -1,10 +1,16 @@
+
+Page 9 
+
+***
+
+
 ## The goal of this page 
 
 This page provides you with the opportunity to learn how to add and post advertisements on the website.
 
 ## Prerequisites
 
-* You must be a **supervisor** in Umm Al-Qura University.
+* You must be a **supervisor** at Umm Al-Qura University.
 * You must log into the system. To learn how [click here](https://github.com/G12Superior/Superior/wiki/Login-to-the-system).
 
 ## Steps 
