@@ -24,7 +24,7 @@ On this page, there is an explanation of how to perform operations on student pa
      1. View student pages and shared content.
      2. Delete inappropriate content.
 
-  **If you don’t have a page then:**
+ **If you don’t have a page then:**
 
   i. Click on “**Create a personal page**”. 
 
