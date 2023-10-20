@@ -27,7 +27,7 @@ On this page, there is an explanation of how to perform operations on student pa
 
      Change the content and add new one.
 
->  View the students' pages
+>  View the students' pages. 
 
      . View student pages and shared content.
      . Delete inappropriate content.
