@@ -26,6 +26,8 @@ The Create Form page(إنشاء نموذج) should open.
 
 Suppose that you will present a course called the Kaizen Course "دورة الكايزن", then you must insert its name in the required field.
 
+![Name](https://github.com/G12Superior/Superior/blob/2595e930b4014a1ab7683db6df60ca4746f8e103/Your%20paragraph%20text%20-%208.png)
+
 Now, insert course description(وصف الدورة).
 
 insert Course presenter(مقدم الدورة).
