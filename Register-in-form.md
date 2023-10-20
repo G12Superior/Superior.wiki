@@ -19,7 +19,7 @@ If you have the course form and attend it, you will be sent a certificate.
 ## **Example:**
 
 
-1. The Create Form page should open.
+1. Open the page by clicking on **"Create Form"** (إنشاء نموذج) option.
 
 ![Create form page](https://github.com/G12Superior/Superior/blob/1c5e5a228f5eedef1d00d449d0a97c4aa295dcfd/Your%20paragraph%20text%20-%2013.png)
 
