@@ -42,7 +42,7 @@ ___
 
 ##  Tips for problems you may encounter...
 
- > ***I cannot add a superior student to the list***
+ > ***I cannot add a Supervisor student to the list***
 
 Most likely you are superior with a new membership. [Contact support team](mailto:support@gmail.com) to solve the problem 
 
