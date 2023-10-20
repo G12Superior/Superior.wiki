@@ -9,7 +9,7 @@ This page provides you with the opportunity to learn how to create forms on the 
 * You must login to the system. To learn how [click here](https://github.com/G12Superior/Superior/wiki/Login-to-the-system).
 
 ## **Steps:**
-1. Open the page by clicking on ”Services" list option.
+1. Click on **"Services"** option on the top of page.
 2. Open the page by clicking on **"Create Form"** option.
 3. Fill out the required data in the course form ( course name, course description, Course presenter, day and date, classroom). 
 4. Click on **“Send”**.
