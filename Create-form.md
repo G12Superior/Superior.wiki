@@ -47,5 +47,3 @@ Once you add and post your course form, it becomes visible to everyone on the we
 7. Finally, click on the “send” button. And this is how it's going to look like when students want to register in it.
 
 ![Register page](https://github.com/G12Superior/Superior/blob/e6224e267b8310dccc07ac177e45e965786619f9/Your%20paragraph%20text%20-%2014.png)
-
-Done!
