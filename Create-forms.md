@@ -38,6 +38,8 @@ insert Course presenter(مقدم الدورة).
  
 Select the day and date of the course(اليوم والتاريخ).
 
+![Day and date](https://github.com/G12Superior/Superior/blob/2595e930b4014a1ab7683db6df60ca4746f8e103/Your%20paragraph%20text%20-%2011.png)
+
 Insert the classroom of the course(قاعة).
 
 Finally, click on “send” button. 
