@@ -38,7 +38,7 @@ Once you add and post your advertisement, it becomes visible to everyone on the 
 
 ![](https://github.com/G12Superior/Superior/blob/main/نسخة%20من%20Your%20paragraph%20text%20-%202.png)
 
-  * If you choose a **"journey"** or **"course"** then you should first create a form and insert its link in the box. 
+  * If you choose a **"journey"** or **"course"** then you should first create a form and insert its link into its respective box. 
 
 ![](https://github.com/G12Superior/Superior/blob/main/Post%20Add.png)
 
