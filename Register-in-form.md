@@ -21,6 +21,8 @@ If you have the course form and attend it, you will be sent a certificate.
 
 The Create Form page should open.
 
+![Create form page](https://github.com/G12Superior/Superior/blob/1c5e5a228f5eedef1d00d449d0a97c4aa295dcfd/Your%20paragraph%20text%20-%2013.png)
+
 Suppose you choose Kaizen course "دورة الكايزن", this page will appear on the screen.
 
 now, insert your name(اسم الطالبة).
