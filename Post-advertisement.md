@@ -10,7 +10,8 @@ This page provides you with the opportunity to learn how to add and post adverti
 
 ## Steps 
 
-1. Click on the "**Add advertisement**" option.
+1. Click on **“Services”** option on the top of the page.
+1. Open the page by clicking on "**Add advertisement**" option.
 3. Choose the type of advertisement you want.
 4. If the advertisement is for a journey or course : 
    1. Create a form.
