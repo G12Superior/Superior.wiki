@@ -17,12 +17,6 @@ This page provides you with the opportunity to learn the steps involved in manag
 
  ![](https://github.com/G12Superior/Superior/blob/6280cc588089b7544e43321f679d0bb6d20cdd72/IMG_0516.jpeg)
 
-1.  Click on the "**Services**"  option at the top of the page.
-2.  Open the page by clicking on the "**Manage Meeting**" option.
-3. Post the information for your meeting.
-4. Notify about the meeting.
-5. Create a summary and share it to grab member’s attention.
-
 ## Expected results
 
 Once you share the meeting on the website, everyone can see it and attend.
