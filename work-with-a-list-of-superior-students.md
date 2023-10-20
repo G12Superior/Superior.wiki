@@ -30,6 +30,7 @@ This page provides you with the opportunity to learn how to execute all the oper
 
 
 ## Expected result
+
 You will be able to handle all operations related to the list of superior students, including creating, updating, and displaying the list, with ease and simplicity.
 
 ## Example
