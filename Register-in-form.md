@@ -21,7 +21,7 @@ If you have the course form and attend it, you will be sent a certificate.
 
 ## Example
 
-Here is an explanation of how to do this, kindly initiate the video by clicking on the provided image.
+Here is an explanation of how to do this, kindly start the video by clicking on the provided image.
 
 [![Watch the video](https://img.youtube.com/vi/_qwYU4CSJR4/hqdefault.jpg)](https://www.youtube.com/embed/_qwYU4CSJR4)
 
