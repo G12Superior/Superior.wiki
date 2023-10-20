@@ -11,5 +11,5 @@ Page 6
 | 7 | [Create form](https://github.com/G12Superior/Superior/wiki/Create-form)
 | 8 | [Manage meeting](https://github.com/G12Superior/Superior/wiki/Manage-meeting)
 | 9 |  [Post advertisement](https://github.com/G12Superior/Superior/wiki/Post-advertisement)
-| 10 |  [ working with superior students page](https://github.com/G12Superior/Superior/wiki/working-with-student-pages)
+| 10 |  [Working with superior student pages](https://github.com/G12Superior/Superior/wiki/Working-with-superior-student-pages)
 | 11 |  [ work with a list of superior students](https://github.com/G12Superior/Superior/wiki/work-with-a-list-of-superior-students)
