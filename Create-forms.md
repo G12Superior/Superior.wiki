@@ -14,7 +14,7 @@ This page provides you with the opportunity to learn how to create forms on the 
 2. Fill out the required data in the course form ( course name, course description, Course presenter, day and date, classroom). 
 3. Click on “send”.
 
-## **Result:**
+## Expected result
 
 Once you add and post your course form, it becomes visible to everyone on the website.
 
