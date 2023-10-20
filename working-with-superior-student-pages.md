@@ -1,4 +1,4 @@
-## Summary
+## The goal of this page 
 
 On this page, there is an explanation of how to perform operations on student pages. 
 
