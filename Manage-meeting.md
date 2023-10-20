@@ -1,4 +1,4 @@
-## Summary
+## The goal of this page 
 
 This page provides you with the opportunity to learn the steps involved in managing a meeting.
 
