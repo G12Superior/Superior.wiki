@@ -1,9 +1,15 @@
+
+Page 6
+
+***
+
+
 ## Table of content
 
 | Page | Content |
 |--- | ---|
-| 1 | [Create form](https://github.com/G12Superior/Superior/wiki/Create-form)
-| 2 | [Manage meeting](https://github.com/G12Superior/Superior/wiki/Manage-meeting)
-| 3 |  [Post advertisement](https://github.com/G12Superior/Superior/wiki/Post-advertisement)
-| 4 |  [ working with superior students page](https://github.com/G12Superior/Superior/wiki/working-with-student-pages)
-| 5 |  [ work with a list of superior students](https://github.com/G12Superior/Superior/wiki/work-with-a-list-of-superior-students)
+| 7 | [Create form](https://github.com/G12Superior/Superior/wiki/Create-form)
+| 8 | [Manage meeting](https://github.com/G12Superior/Superior/wiki/Manage-meeting)
+| 9 |  [Post advertisement](https://github.com/G12Superior/Superior/wiki/Post-advertisement)
+| 10 |  [ working with superior students page](https://github.com/G12Superior/Superior/wiki/working-with-student-pages)
+| 11 |  [ work with a list of superior students](https://github.com/G12Superior/Superior/wiki/work-with-a-list-of-superior-students)
