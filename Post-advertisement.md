@@ -4,7 +4,7 @@ This page provides you with the opportunity to learn how to add and post adverti
 
 ## Prerequisites
 
-* You must be a **supervisor** at Umm Al-Qura University.
+* You must be a **supervisor** in Umm Al-Qura University.
 
 * You must log into the system. To learn how [click here](https://github.com/G12Superior/Superior/wiki/Login-to-the-system).
 
@@ -16,7 +16,7 @@ This page provides you with the opportunity to learn how to add and post adverti
 4. If the advertisement is for a journey or course : 
    1. Create a form.
 
-      >If you want to know how to create a form [click here](https://github.com/G12Superior/Superior/wiki/Create-forms)
+      >If you want to know how to create a form [click here](https://github.com/G12Superior/Superior/wiki/Create-forms).
    2. Insert the form link with the advertisement.
 
 If not :
