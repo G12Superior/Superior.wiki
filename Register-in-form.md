@@ -13,7 +13,7 @@ This page provides you with the opportunity to learn how to register for a cours
 3. Fill out the required data in the course form ( student name , student ID , phone number) 
 4. Click on “Register”.
 
-## **Result:**
+## Expected result
 If you have the course form and attend it, you will be sent a certificate.
 
 ## **Example:**
