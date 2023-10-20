@@ -24,7 +24,7 @@ The person you sent a message to, will receive it.
 
 ![](https://github.com/G12Superior/Superior/blob/main/B37B99CB-3F99-4EE1-AFEA-2D4086111C00.png)
 
-2. Suppose you want to send a message to wejdan Choose wejdan’s box to send a message.
+2. Suppose you want to send a message to wejdan, then choose wejdan’s box to send a message.
 
 ![](https://github.com/G12Superior/Superior/blob/main/D5D00C4B-D456-48D2-96B2-A9CD6F9AEB13.png)
 
