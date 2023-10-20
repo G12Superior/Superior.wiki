@@ -40,16 +40,16 @@ You will always be able to perform all operations: creating, editing, and viewin
 
 1. Open the page by clicking on **“Personal pages”** (الصفحات الشخصية) option.
 
-![]()
+![](https://github.com/G12Superior/Superior/blob/main/Your%20paragraph%20text%20-%2020.png)
 
-2. Click on **“Create a personal page”**  (إنشاء صفحة شخصية) to post content .
+2. Click on **“Create a personal page”**  (إنشاء صفحة شخصية) to post content.
 
-![]()
+![](https://github.com/G12Superior/Superior/blob/main/Your%20paragraph%20text%20-%2021.png)
 
 3. Click on **“Edit personal page”** (تعديل الصفحة الشخصية) to update the page.
 
-![]()
+![](https://github.com/G12Superior/Superior/blob/main/Your%20paragraph%20text%20-%2022.png)
 
-4. Click on **“View the students pages”**  (عرض صفحات الطالبات) view students pages and remove the Inappropriate post if found.
+4. Click on **“View the students' pages”**  (عرض صفحات الطالبات) to view students' pages and remove the Inappropriate post if found.
 
-![](https://github.com/G12Superior/Superior/commit/e813b4bed3b0c767486cdd06151772592441ab75)
+![](https://github.com/G12Superior/Superior/blob/main/Your%20paragraph%20text%20-%2023.png)
