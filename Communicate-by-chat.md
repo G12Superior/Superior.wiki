@@ -9,6 +9,7 @@ This page provides you with the opportunity to learn how to communicate with oth
 * You must login to the system. To learn how [click here](https://github.com/G12Superior/Superior/wiki/Login-to-the-system).
 
 ## Steps
+1. Click on "**Services**"  option on the top of the page.
 1. Open the page by clicking on the **”Communication”** option.
 1. Choose the chat you want by clicking on the user’s name.
 1. Start chatting with the other person.
