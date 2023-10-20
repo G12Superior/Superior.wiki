@@ -16,7 +16,7 @@ This page provides you with the opportunity to learn how to add and post adverti
    1. Create a form.
 
       >If you want to know how to create a form [click here](https://github.com/G12Superior/Superior/wiki/Create-forms).
-   2. Insert the form link with the advertisement.
+   2. Insert the form link into its respective box.
 
 If not :
 Just post your advertisement. 
@@ -38,7 +38,11 @@ Once you add and post your advertisement, it becomes visible to everyone on the 
 
 ![](https://github.com/G12Superior/Superior/blob/main/نسخة%20من%20Your%20paragraph%20text%20-%202.png)
 
-3.  Click on **Inserting an image** (إدراج صورة) and upload the image. 
+  * If you choose a **"journey"** or **"course"** then you should first create a form and insert its link in the box. 
+
+![](https://github.com/G12Superior/Superior/blob/main/نسخة%20من%20Your%20paragraph%20text%20-%201.png)
+
+3.  Click on **"Inserting an image"** (إدراج صورة) and upload the image. 
 
 Suppose you want to add an advertisement for a meeting, then you have to choose the meeting option, then upload an image that describes your meeting. 
 
