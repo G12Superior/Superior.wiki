@@ -1,14 +1,14 @@
-## **Summary:**
+## **Summary**
 
 This page provides you with the opportunity to learn how to create forms on the website.
 
-## **Prerequisites:**
+## **Prerequisites**
 
 * You must be **supervisor** at Umm Al-Qura University.
 
 * You must login to the system. To learn how [click here](https://github.com/G12Superior/Superior/wiki/Login-to-the-system).
 
-## **Steps:**
+## **Steps**
 1. Click on **"Services"** option on the top of the page.
 2. Open the page by clicking on **"Create Form"** option.
 3. Fill out the required data in the course form (course name, course description, course presenter, day and date, classroom). 
@@ -18,7 +18,7 @@ This page provides you with the opportunity to learn how to create forms on the 
 
 Once you add and post your course form, it becomes visible to everyone on the website.
 
-## **Example:**
+## **Example**
 
 1. Open the page by clicking on **"Create Form"** (إنشاء نموذج) option.
 
