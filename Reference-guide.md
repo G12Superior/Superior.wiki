@@ -1,23 +1,23 @@
-* Superiority unit system
+##  Superiority unit system
 
 The superiority unit system is meant to help students and supervisors of the unit in Umm Al-Qura University by building a system that allows them to communicate with each other and provide services, such as: posting advertisements and managing meetings, It provides courses that help you develop in your field and provides you with enriching business journey.
 
 
 ___
 
-* You should know...
+##  You should know...
 
  This system is specific to Umm Al-Qura University students and supervisors and is therefore subject to the regulations and laws set by Umm Al-Qura
 
 ___
 
 
-* Elements of interface
+##  Elements of interface
 
  ![](https://github.com/G12Superior/Superior/blob/main/IMG_1811.jpeg)
 ___
 
-* Some Tasks You Can Achieve...
+## Some Tasks You Can Achieve...
 
 * Managing meetings
 * Communication between supervisors and students
@@ -33,14 +33,14 @@ ___
 
 ___
  
-* You must use...
+##  You must use...
 
 
 A suitable format for sharing images as PNJ and JPEG
 
 ___
 
-* Tips for problems you may encounter...
+##  Tips for problems you may encounter...
 
  > ***I cannot add a superior student to the list***
 
