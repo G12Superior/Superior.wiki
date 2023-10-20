@@ -5,7 +5,7 @@ Page 15
 
 ##  Superiority Unit System
 
-The Superiority Unit System is meant to help students and supervisors of the unit at Umm Al-Qura University by building a system that allows them to communicate with each other and provide services, such as posting advertisements and managing meetings. It also provides courses that help you develop in your field.
+The Superiority Unit System is meant to help students and supervisors of the unit at Umm Al-Qura University by building a system that allows them to communicate with each other and provide services, such as posting advertisements and managing meetings. It also provides courses that help you develop yourself in any field.
 
 
 ___
