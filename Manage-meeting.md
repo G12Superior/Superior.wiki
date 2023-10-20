@@ -15,6 +15,8 @@ This page provides you with the opportunity to learn the steps involved in manag
 
 ## Steps
 
+ ![](https://github.com/G12Superior/Superior/blob/6280cc588089b7544e43321f679d0bb6d20cdd72/IMG_0516.jpeg)
+
 1.  Click on the "**Services**"  option at the top of the page.
 2.  Open the page by clicking on the "**Manage Meeting**" option.
 3. Post the information for your meeting.
