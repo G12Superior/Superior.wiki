@@ -30,7 +30,7 @@ Once you add and post your advertisement, it becomes visible to everyone on the 
 
 ## Example
 
-1. Open the page by clicking on **Add advertisement** **(إضافة إعلان)** option.
+1. Open the page by clicking on **”Add advertisement”** **(إضافة إعلان)** option.
 
 ![](https://github.com/G12Superior/Superior/blob/main/نسخة%20من%20Your%20paragraph%20text%20-%201.png)
 
