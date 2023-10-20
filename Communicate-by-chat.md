@@ -5,15 +5,13 @@ This page provides you with the opportunity to learn how to communicate with oth
 ## Prerequisites 
 
 * You must be a **student** or **supervisor** in Umm Al-Qura University.
-
 * You must log into the system. To learn how [click here](https://github.com/G12Superior/Superior/wiki/Login-to-the-system).
 
 ## Steps
-1. Click on the "**Services**"  option at the top of the page.
+
 1. Open the page by clicking on the **” Communication ”** option.
 1. Choose the chat you want by clicking on the user’s name.
 1. Start chatting with the other person.
-
 
 ## Expected result
 
