@@ -2,7 +2,7 @@ We are more than happy to answer your questions, and help you with your problems
 
 ## You can reach us through:
 
-Select on the wanted method by clicking on it.
+Select the wanted method by clicking on it.
 
 * [Email address](mailto:cis@uqu.edu.sa)
 
