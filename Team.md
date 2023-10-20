@@ -17,7 +17,7 @@ We are a team of female students enrolled at Umm Al-Qura University, specializin
 
 
 <svg width="32" height="32" xmlns="http://www.w3.org/2000/svg">
-    <path d= <?xml version="1.0" encoding="UTF-8"?>
+    <path d=<?xml version="1.0" encoding="UTF-8"?>
 <!-- Generator: visioncortex VTracer 0.6.1 -->
 <svg version="1.1" xmlns="http://www.w3.org/2000/svg" width="1280" height="1022">
 <path d="M0 0 C422.4 0 844.8 0 1280 0 C1280 337.26 1280 674.52 1280 1022 C857.6 1022 435.2 1022 0 1022 C0 684.74 0 347.48 0 0 Z " fill="#3FBDBE" transform="translate(0,0)"/>
