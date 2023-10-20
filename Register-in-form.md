@@ -10,7 +10,7 @@ This page provides you with the opportunity to learn how to register for a cours
 ## **Steps:**
 1. Open create form page.
 2. Choose the course you want to register for.
-3. Fill out the required data in the course form ( student name , student ID , phone number) 
+3. Fill out the required data in the course form ( student name , student ID , phone number).
 4. Click on “Register”.
 
 ## Expected result
@@ -19,17 +19,17 @@ If you have the course form and attend it, you will be sent a certificate.
 ## **Example:**
 
 
-The Create Form page should open 
+The Create Form page should open.
 
-Suppose you choose Kaizen course "دورة الكايزن", this page will appear on the screen
+Suppose you choose Kaizen course "دورة الكايزن", this page will appear on the screen.
 
-now, insert your name(اسم الطالبة)
+now, insert your name(اسم الطالبة).
 
-insert your ID number(الرقم الجامعي)
+insert your ID number(الرقم الجامعي).
  
-insert your phone number(رقم الجوال)
+insert your phone number(رقم الجوال).
 
-Finally, click on “Register”(تسجيل) button
+Finally, click on “Register”(تسجيل) button.
 
 
 Done!
