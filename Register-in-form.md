@@ -46,6 +46,5 @@ If you have the course form and attend it, you will be sent a certificate.
 ![Register button ](https://github.com/G12Superior/Superior/blob/93872725538a719e37f6eafd44f646d442acd1ea/Your%20paragraph%20text%20-%2017.png)
 
 
-[![Watch the video] 
-(https://img.youtube.com/vi/kELe1cgOuIU/hqdefault.jpg)](https://www.youtube.com/embed/kELe1cgOuIU)
+[![Watch the video](https://img.youtube.com/vi/kELe1cgOuIU/hqdefault.jpg)](https://www.youtube.com/embed/kELe1cgOuIU)
 
