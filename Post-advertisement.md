@@ -5,7 +5,6 @@ This page provides you with the opportunity to learn how to add and post adverti
 ## Prerequisites
 
 * You must be a **supervisor** in Umm Al-Qura University.
-
 * You must log into the system. To learn how [click here](https://github.com/G12Superior/Superior/wiki/Login-to-the-system).
 
 ## Steps 
@@ -38,7 +37,6 @@ Once you add and post your advertisement, it becomes visible to everyone on the 
 2. You have to choose the type of advertisement (نوع الإعلان) that you want from the list.
 
 ![](https://github.com/G12Superior/Superior/blob/main/نسخة%20من%20Your%20paragraph%20text%20-%202.png)
-
 
 3.  Click on **Inserting an image** (إدراج صورة) and upload the image. 
 
