@@ -1,10 +1,16 @@
+
+Page 4
+
+***
+
+
 ## The goal of this page 
 
 This page provides you with the opportunity to learn how to log into the system successfully.
 
 ## Prerequisites
 
-You must be a **student** or **supervisor** in Umm Al-Qura University.
+You must be a **student** or **supervisor** at Umm Al-Qura University.
 
 ## Steps
 
