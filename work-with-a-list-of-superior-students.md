@@ -1,6 +1,6 @@
 ## Summary 
 
-This page provides you with the opportunity to learn how to execute all the operations in the superior students list page.
+This page provides you with the opportunity to learn how to execute all the operations on the superior students' list page.
 
 ## Prerequisites
 
@@ -10,8 +10,8 @@ This page provides you with the opportunity to learn how to execute all the oper
 
 ## Steps 
 
- 1. click on the “**Services**” option on the top of the page. 
- 2. Open the page by clicking on “**Superior students’s list**” option
+ 1. click on the “**Services**” option at the top of the page. 
+ 2. Open the page by clicking on the “**Superior students’s list**” option
  3. 
 
    **If you already have a list then you can:**
@@ -23,7 +23,7 @@ This page provides you with the opportunity to learn how to execute all the oper
   *   Show the list : 
       1. Click on “**Show the list**” and the list will appear.
 
-   **If you don’t have a list of superior students then :**
+   **If you don’t have a list of superior students then:**
 
   i. Click on “**Create a list**”. 
 
