@@ -1,10 +1,16 @@
+
+Page 7
+
+***
+
+
 ## The goal of this page 
 
 This page provides you with the opportunity to learn how to create forms on the website.
 
 ## Prerequisites
 
-* You must be **supervisor** in Umm Al-Qura University.
+* You must be **supervisor** at Umm Al-Qura University.
 * You must log into the system. To learn how [click here](https://github.com/G12Superior/Superior/wiki/Login-to-the-system).
 
 ## Steps
