@@ -6,7 +6,7 @@ Select the wanted method by clicking on it.
 
 * [Email address](mailto:cis@uqu.edu.sa)
 
-* [Chat](https://wa.me/+966565054530)
+* [Chat](https://wa.me/+966565054530) 📷
 
 * [Instagram](https://instagram.com/superiority_unit?igshid=OGQ5ZDc2ODk2ZA%3D%3D&utm_source=qr)
 
