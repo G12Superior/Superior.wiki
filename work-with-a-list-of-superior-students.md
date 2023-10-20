@@ -6,12 +6,12 @@ This page provides you with the opportunity to learn how to execute all the oper
 
 * You must be a **supervisor** at Umm Al-Qura University.
 
-* You must login to the system. To learn how [click here](https://github.com/G12Superior/Superior/wiki/Login-to-the-system).
+* You must log in to the system. To learn how [click here](https://github.com/G12Superior/Superior/wiki/Login-to-the-system).
 
 ## Steps 
 
  1. click on the “**superior students's list**” option. 
-2.  **If you already have a list then you can :**
+2.  **If you already have a list then you can:**
   *   Update the list :
       1. Click on the “**Update the list**” option. 
        2.  check the GPA (Grade point average) for each student.   
