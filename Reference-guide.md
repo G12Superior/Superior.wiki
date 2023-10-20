@@ -12,7 +12,7 @@ ___
 
 ##  You should know...
 
- This system is specific to Umm Al-Qura University students and supervisors and is therefore subject to the regulations and laws set by Umm Al-Qura. 
+ This system is specific to Umm Al-Qura University students and supervisors and is therefore subject to the regulations and laws set by University . 
 
 ___
 
