@@ -6,11 +6,11 @@ This page provides you with the opportunity to learn how to create forms on the 
 
 * You must be **supervisor** at Umm Al-Qura University.
 
-* You must login to the system. To learn how [click here](https://github.com/G12Superior/Superior/wiki/Login-to-the-system).
+* You must log into the system. To learn how [click here](https://github.com/G12Superior/Superior/wiki/Login-to-the-system).
 
 ## Steps
-1. Click on **"Services"** option on the top of the page.
-2. Open the page by clicking on **"Create Form"** option.
+1. Click on the **"Services"** option at the top of the page.
+2. Open the page by clicking on the **"Create Form"** option.
 3. Fill out the required data in the course form (course name, course description, course presenter, day and date, classroom). 
 4. Click on **“Send”**.
 
@@ -44,7 +44,7 @@ Once you add and post your course form, it becomes visible to everyone on the we
 
 ![Classroom ](https://github.com/G12Superior/Superior/blob/2595e930b4014a1ab7683db6df60ca4746f8e103/Your%20paragraph%20text%20-%2012.png)
 
-7. Finally, click on “send” button. And this is how it's going to look like when students want to register in it.
+7. Finally, click on the “send” button. And this is how it's going to look like when students want to register in it.
 
 ![Register page](https://github.com/G12Superior/Superior/blob/e6224e267b8310dccc07ac177e45e965786619f9/Your%20paragraph%20text%20-%2014.png)
 
