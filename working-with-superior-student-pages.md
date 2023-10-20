@@ -52,4 +52,4 @@ You will always be able to perform all operations: creating, editing, and viewin
 
 4. Click on **“View the students pages”**  (عرض صفحات الطالبات) view students pages and remove the Inappropriate post if found.
 
-     (https://github.com/G12Superior/Superior/commit/e813b4bed3b0c767486cdd06151772592441ab75)
+     [](https://github.com/G12Superior/Superior/commit/e813b4bed3b0c767486cdd06151772592441ab75)
