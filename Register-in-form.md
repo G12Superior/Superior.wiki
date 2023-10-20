@@ -9,7 +9,7 @@ This page provides you with the opportunity to learn how to register for a cours
 
 ## **Steps:**
 1. Click on **"Services"** option on the top of page.
-2. Open create form page.
+2. Open the page by clicking on **"Create Form"** option.
 3. Choose the course you want to register for.
 4. Fill out the required data in the course form ( student name , student ID , phone number).
 5. Click on “Register”.
