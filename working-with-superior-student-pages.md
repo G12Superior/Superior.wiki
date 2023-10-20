@@ -4,13 +4,12 @@ On this page, there is an explanation of how to perform operations on student pa
 
 ## Prerequisites
 
-* You must be a **supervisor** at Umm Al-Qura University.
-
+* You must be a **supervisor** in Umm Al-Qura University.
 * You must log into the system. To learn how [click here](https://github.com/G12Superior/Superior/wiki/Login-to-the-system).
 
 ## Steps
 
-1. Click on the "**Services**" option at the top of the page.
+1. Click on the **"Services"** option at the top of the page.
 2. Open the page by clicking on the **"Personal pages"** option.
 
  **If you already have a page:**
@@ -26,7 +25,7 @@ On this page, there is an explanation of how to perform operations on student pa
 
  **If you don’t have a page then:**
 
-  i. Click on “**Create a personal page**”. 
+  i. Click on **“Create a personal page”**. 
 
   ii. post content.
 
@@ -37,19 +36,20 @@ On this page, there is an explanation of how to perform operations on student pa
 
 You will always be able to perform all operations: creating, editing, and viewing pages, with ease and simplicity.
 
-
 ## Example
-1. Open the page by clicking on “**Personal pages**” **( الصفحات الشخصية )** option.
+
+1. Open the page by clicking on **“Personal pages”** (الصفحات الشخصية) option.
 
 ![]()
 
-2. Click on “**Create a personal page**” **( إنشاء صفحة شخصية )** to post content .
+2. Click on **“Create a personal page”**  (إنشاء صفحة شخصية) to post content .
 
 ![]()
 
-3. Click on “**Edit personal page**” **( تعديل الصفحة الشخصية )** to update the page.
+3. Click on **“Edit personal page”** (تعديل الصفحة الشخصية) to update the page.
 
 ![]()
 
-4. Click on “**View the students' pages**” **( عرض صفحات الطالبات )** view students pages and remove the Inappropriate post if found.
+4. Click on **“View the students pages”**  (عرض صفحات الطالبات) view students pages and remove the Inappropriate post if found.
+
      (https://github.com/G12Superior/Superior/commit/e813b4bed3b0c767486cdd06151772592441ab75)
