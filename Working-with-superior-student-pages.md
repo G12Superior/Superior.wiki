@@ -1,10 +1,16 @@
+
+Page 10 
+
+***
+
+
 ## The goal of this page 
 
 On this page, there is an explanation of how to perform operations on student pages. 
 
 ## Prerequisites
 
-* You must be a **supervisor** in Umm Al-Qura University.
+* You must be a **supervisor** at Umm Al-Qura University.
 * You must log into the system. To learn how [click here](https://github.com/G12Superior/Superior/wiki/Login-to-the-system).
 
 ## Steps
