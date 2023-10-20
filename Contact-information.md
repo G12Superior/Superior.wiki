@@ -6,8 +6,7 @@ Select the wanted method by clicking on it.
 
 * [Email address](mailto:cis@uqu.edu.sa)
 
-* [Chat]
-(https://wa.me/+966565054530)
+* [Chat](https://wa.me/+966565054530)
 
 * [Instagram]()
 
