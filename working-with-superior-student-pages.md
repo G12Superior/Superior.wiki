@@ -52,6 +52,6 @@ You will always be able to perform all operations: creating, editing, and viewin
 
 ![]()
 
-4. Click on “**View the students' pages**” **( عرض صفحات الطالبات )** to display the page.
+4. Click on “**View the students' pages**” **( عرض صفحات الطالبات )** view students pages and remove the Inappropriate post if found.
 
 ![]()
