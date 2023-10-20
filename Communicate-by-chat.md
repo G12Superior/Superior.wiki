@@ -1,10 +1,16 @@
+
+Page 5
+
+***
+
+
 ## The goal of this page 
 
 This page provides you with the opportunity to learn how to communicate with other students or supervisors using the chat.
 
 ## Prerequisites 
 
-* You must be a **student** or **supervisor** in Umm Al-Qura University.
+* You must be a **student** or **supervisor** at Umm Al-Qura University.
 * You must log into the system. To learn how [click here](https://github.com/G12Superior/Superior/wiki/Login-to-the-system).
 
 ## Steps
