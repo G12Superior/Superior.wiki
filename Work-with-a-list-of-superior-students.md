@@ -6,17 +6,17 @@ Page 11
 
 ## The goal of this page 
 
-This page provides you with the opportunity to learn how to execute all the operations on the superior students list page.
+This page provides you with the opportunity to learn how to execute all the operations on the superior students' list page.
 
 ## Prerequisites
 
-* You must be a **supervisor** in Umm Al-Qura University.
+* You must be a **supervisor** at Umm Al-Qura University.
 * You must log in to the system. To learn how [click here](https://github.com/G12Superior/Superior/wiki/Login-to-the-system).
 
 ## Steps 
 
  1. click on the “**Services**” option at the top of the page. 
- 2. Open the page by clicking on the “**Superior students’s list**” option
+ 2. Open the page by clicking on the “**Superior students’ list**” option
  3. 
 
    **If you already have a list then you can:**
@@ -41,7 +41,7 @@ You will be able to handle all operations related to the list of superior studen
 
 ## Example
 
-1. Open the page by clicking on “**Superior students list**” (قائمة الطالبات المتفوقات) option.
+1. Open the page by clicking on “**Superior students' list**” (قائمة الطالبات المتفوقات) option.
 
 ![](https://github.com/G12Superior/Superior/blob/main/DE1F6010-F12E-40B0-A97B-6426A5FFD5C6.png)
 
