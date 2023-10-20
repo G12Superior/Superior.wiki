@@ -9,10 +9,10 @@ This page provides you with the opportunity to learn how to create forms on the 
 * You must login to the system. To learn how [click here](https://github.com/G12Superior/Superior/wiki/Login-to-the-system).
 
 ## **Steps:**
-
-1. Open create from page.
-2. Fill out the required data in the course form ( course name, course description, Course presenter, day and date, classroom). 
-3. Click on “send”.
+1. Click on **"Communication"** option on the top of page.
+2. Open the page by clicking on **"Create Form"** option.
+3. Fill out the required data in the course form ( course name, course description, Course presenter, day and date, classroom). 
+4. Click on “send”.
 
 ## Expected result
 
@@ -20,7 +20,7 @@ Once you add and post your course form, it becomes visible to everyone on the we
 
 ## **Example:**
 
-The Create Form page(إنشاء نموذج) should open.
+Open the page by clicking on **"Create Form"**(إنشاء نموذج) option.
 
 ![Create form page](https://github.com/G12Superior/Superior/blob/2595e930b4014a1ab7683db6df60ca4746f8e103/Your%20paragraph%20text%20-%207.png)
 
