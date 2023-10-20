@@ -15,3 +15,4 @@ We are a team of female students enrolled at Umm Al-Qura University, specializin
 | Aliyah Alabdali | [Linked-in](http://linkedin.com/in/aliyah-alabdali-5ba599274)
 | Ghala Alotaibi |[Linked-in](https://www.linkedin.com/in/ghala-khaled-278767272/)
 
+![Logo](1bbeb4629a76666480f11952e54dc722.svg)
