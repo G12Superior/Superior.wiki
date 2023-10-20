@@ -11,16 +11,22 @@ ___
 
 ___
 
+
+* Elements of interface
+
+ ![](https://github.com/G12Superior/Superior/blob/main/IMG_1811.jpeg)
+___
+
 * Some Tasks You Can Achieve...
 
 * Managing meetings
 * Communication between supervisors and students
 * Share useful courses and journeys
      * Create a form for the journey or course 
-     * Request providing  course
+     * Request providing course
      * It will be approved or rejected
      * He enters the necessary information
-     * post an advertisement for it
+     * Post an advertisement for it
      * Then students can register on the form
      * Send notifications to inform them of the acceptance
 
