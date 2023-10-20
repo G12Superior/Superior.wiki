@@ -20,7 +20,7 @@ Once you add and post your course form, it becomes visible to everyone on the we
 
 ## **Example:**
 
-Open the page by clicking on **"Create Form"**(إنشاء نموذج) option.
+Open the page by clicking on **"Create Form"** (إنشاء نموذج) option.
 
 ![Create form page](https://github.com/G12Superior/Superior/blob/2595e930b4014a1ab7683db6df60ca4746f8e103/Your%20paragraph%20text%20-%207.png)
 
