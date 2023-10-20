@@ -1,8 +1,5 @@
 # Meet the **teem**
 
-<img src=https://github.com/G12Superior/Superior/blob/70fb722d94a1c81df59bc9bd09070b2db2a3af1d/0FCF9128-3C68-44D1-8646-48655D03C477.jpeg alt="Image Description" width="100" height="70">
-
-
 
 ***
 
