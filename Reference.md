@@ -11,7 +11,7 @@ ___
 
 ___
 
-> Some Tasks you can achieve...
+> Some Tasks You Can Achieve...
 
 * Managing meetings
 * Communication between supervisors and students
@@ -42,7 +42,7 @@ Most likely you are superior with a new membership. [Contact support team](mailt
 
  ***The advertisement or course image does not appear***
 
- Make sure the image is in png or jpeg format
+ Make sure the image is in PNG or JPEG format
 
  ***The edits I make on my page are not saved***
 
