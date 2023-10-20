@@ -19,27 +19,27 @@ If you have the course form and attend it, you will be sent a certificate.
 ## **Example:**
 
 
-The Create Form page should open.
+1. The Create Form page should open.
 
 ![Create form page](https://github.com/G12Superior/Superior/blob/1c5e5a228f5eedef1d00d449d0a97c4aa295dcfd/Your%20paragraph%20text%20-%2013.png)
 
-Suppose you choose Kaizen course "دورة الكايزن", this page will appear on the screen.
+2. Suppose you choose Kaizen course "دورة الكايزن", this page will appear on the screen.
 
 ![Course ](https://github.com/G12Superior/Superior/blob/93872725538a719e37f6eafd44f646d442acd1ea/Your%20paragraph%20text%20-%2014.png)
 
-now, insert your name(اسم الطالبة).
+3. Now, insert your name(اسم الطالبة).
 
 ![studint name](https://github.com/G12Superior/Superior/blob/1c5e5a228f5eedef1d00d449d0a97c4aa295dcfd/Your%20paragraph%20text%20-%2014.png)
 
-insert your ID number(الرقم الجامعي).
+4. Insert your ID number(الرقم الجامعي).
 
 ![ID](https://github.com/G12Superior/Superior/blob/93872725538a719e37f6eafd44f646d442acd1ea/Your%20paragraph%20text%20-%2015.png)
  
-insert your phone number(رقم الجوال).
+5. Insert your phone number(رقم الجوال).
 
 ![Phone number ](https://github.com/G12Superior/Superior/blob/93872725538a719e37f6eafd44f646d442acd1ea/Your%20paragraph%20text%20-%2016.png)
 
-Finally, click on “Register”(تسجيل) button.
+6. Finally, click on “Register”(تسجيل) button.
 
 ![Register button ](https://github.com/G12Superior/Superior/blob/93872725538a719e37f6eafd44f646d442acd1ea/Your%20paragraph%20text%20-%2017.png)
 
