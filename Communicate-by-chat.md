@@ -4,7 +4,7 @@ This page provides you with the opportunity to learn how to communicate with oth
 
 ## Prerequisites 
 
-* You must be a **student** or **supervisor** in Umm Al-Qura University.
+* You must be a **student** or **supervisor** at Umm Al-Qura University.
 
 * You must login to the system. To learn how [click here](https://github.com/G12Superior/Superior/wiki/Login-to-the-system).
 
