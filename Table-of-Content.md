@@ -30,12 +30,12 @@
 | Page | Content |
 |--- | ---|
 | 1 | [Introduction](https://github.com/G12Superior/Superior/wiki/Introduction)
-| 2 | [**General services**](https://github.com/G12Superior/Superior/wiki/General-services)
+| 2 | [General services](https://github.com/G12Superior/Superior/wiki/General-services)
 | 3 |   Login to the system
 | 4 |   Communicate by chat
 | 5 | [Supervisors services](https://github.com/G12Superior/Superior/wiki/Supervisors-services)
-| 6 | **Create form**
-| 7 | **Manage meeting**
+| 6 |   Create form
+| 7 |   Manage meeting
 | 8 | **Post advertisement**
 | 9 | **Working with superior students page**
 | 10 | **Work with a list of superior students**
