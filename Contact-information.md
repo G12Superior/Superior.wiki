@@ -10,5 +10,5 @@ Select the wanted method by clicking on it.
 
 * 📷 [Instagram](https://instagram.com/superiority_unit?igshid=OGQ5ZDc2ODk2ZA%3D%3D&utm_source=qr)
 
-* [X](https://twitter.com/renad0309575210?s=21&t=HLY0oKqEVMCR1vlxPRxv0w) 
+* 🇽 [X](https://twitter.com/renad0309575210?s=21&t=HLY0oKqEVMCR1vlxPRxv0w) 
 
