@@ -9,7 +9,7 @@ This page provides you with the opportunity to learn how to communicate with oth
 * You must login to the system. To learn how [click here](https://github.com/G12Superior/Superior/wiki/Login-to-the-system).
 
 ## Steps
-1. Click on the **”Communication”** option on the top of page.
+1. Open the page by clicking on the **”Communication”** option.
 1. Choose the chat you want by clicking on the user’s name.
 1. Start chatting with the other person.
 
@@ -20,7 +20,7 @@ The person you sent a message to, will receive it.
 
 ## Example
 
-Sending a message to wejdan:
+Suppose you want to send a message to wejdan:
 
 1. Click on the **”Communication”** (التواصل) option.
 
