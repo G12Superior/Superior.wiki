@@ -5,7 +5,7 @@ Page 14
 
 ## The goal of this page 
 
-This page will answer the most (FAQ) frequently asked questions from the users.
+This page will answer the most frequently asked questions (FAQ) from the users.
 ___
 
 >   When is approval for the journey issued?
