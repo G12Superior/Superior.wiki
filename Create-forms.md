@@ -44,7 +44,7 @@ Select the classroom (قاعة) in which the course will be offered.
 
 ![Classroom ](https://github.com/G12Superior/Superior/blob/2595e930b4014a1ab7683db6df60ca4746f8e103/Your%20paragraph%20text%20-%2012.png)
 
-Finally, click on “send” button, and this is how it's going to look like when students wants to register in it.
+Finally, click on “send” button. And this is how it's going to look like when students want to register in it.
 
 ![Register page](https://github.com/G12Superior/Superior/blob/e6224e267b8310dccc07ac177e45e965786619f9/Your%20paragraph%20text%20-%2014.png)
 
