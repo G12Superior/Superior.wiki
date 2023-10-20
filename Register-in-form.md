@@ -25,9 +25,10 @@ The Create Form page should open.
 
 Suppose you choose Kaizen course "دورة الكايزن", this page will appear on the screen.
 
-![Choosing course ](https://github.com/G12Superior/Superior/blob/1c5e5a228f5eedef1d00d449d0a97c4aa295dcfd/Your%20paragraph%20text%20-%2014.png)
 
 now, insert your name(اسم الطالبة).
+
+![studint name](https://github.com/G12Superior/Superior/blob/1c5e5a228f5eedef1d00d449d0a97c4aa295dcfd/Your%20paragraph%20text%20-%2014.png)
 
 insert your ID number(الرقم الجامعي).
  
