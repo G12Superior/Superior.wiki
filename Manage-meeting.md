@@ -10,8 +10,8 @@ This page provides you with the opportunity to learn the steps involved in manag
 
 ## Steps
 
-1. Go to the "**Services**" page.
-2. Click on "**Manage Meeting**".
+1.  Click on "**Services**"  option on the top of the page.
+2.  Open the page by clicking on "**Manage Meeting**" option.
 3. Post the information for your meeting.
 4. Notify about the meeting.
 5. Create a summary and share it to grab members’ attention.
