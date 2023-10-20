@@ -22,9 +22,9 @@ This page provides you with the opportunity to learn how to execute all the oper
   *   Show the list : 
       1. Click on “**Show the list**” and the list will appear.
 
-   **If you don’t have a list of superior students:**
-   1. Click on “**Create a list**”. 
-   2. Show the list.
+   **If you don’t have a list of superior students then :**
+   i. Click on “**Create a list**”. 
+   ii. Show the list.
 
 
 ## Expected result
