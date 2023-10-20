@@ -17,7 +17,7 @@ ___
 
 ##  Share useful courses and journeys
 
- ![](https://github.com/G12Superior/Superior/blob/6280cc588089b7544e43321f679d0bb6d20cdd72/IMG_0517.jpeg)
+ ![](https://github.com/G12Superior/Superior/blob/d1b545ad4192e7392a18c61f57fc4a1826fa7c76/IMG_0518.jpeg)
 ___
 
 
