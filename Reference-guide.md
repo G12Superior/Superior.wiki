@@ -37,7 +37,7 @@ ___
 
 ##  Tips for problems you may encounter...
 
- > ***I cannot add a Supervisor student to the list***. 
+ > ***I cannot add a Supervisory student to the list***. 
 
 Most likely you are superior with a new membership. [Contact support team](mailto:support@gmail.com) to solve the problem.  
 
@@ -47,7 +47,7 @@ Most likely you are superior with a new membership. [Contact support team](mailt
 
  > ***The edits I make on my page are not saved***. 
 
-* Click on the auto-save before leaving the page. 
+* Click on the auto-save button before leaving the page. 
 * It may be a connection problem if you are using a cellular network. Use Wi-Fi. 
 
  > ***I cannot write in chat***. 
