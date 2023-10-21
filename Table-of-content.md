@@ -20,7 +20,7 @@ Page 1
 | 11 |   Work with a list of superior students
 | 12 | [Students services](https://github.com/G12Superior/Superior/wiki/Students-services)
 | 13 |   Register in form
-| 14 |  [Most frequent questions](https://github.com/G12Superior/Superior/wiki/FAQ)
+| 14 |  [Most frequent questions](https://github.com/G12Superior/Superior/wiki/Most-frequent-questions)
 | 15 |  [Reference guide](https://github.com/G12Superior/Superior/wiki/Reference-guide)
 | 16 |  [About us](https://github.com/G12Superior/Superior/wiki/About-us)
 | 17 |    Contact information                           
