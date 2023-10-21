@@ -30,6 +30,15 @@ ___
 
 ___
 
+| words | meaning |
+|--- | ---|
+| Banned | You cannot use the services provided by the system |
+| Register in form | Or a **registration form** is a list of fields that a user will complete with information and send to a company or individual. |
+| Journey | The act of traveling from one place to another |
+| Notification | messages you receive via email |  
+
+___
+
  
 ##  You must use...
 
@@ -57,16 +66,6 @@ Most likely, you are a supervisor with a new membership. [Contact support team](
  > ***I cannot write in chat***. 
 
  Make sure that your account has not been banned. 
-
-___
-
-| words | meaning |
-|--- | ---|
-| Banned | You cannot use the services provided by the system |
-| Register in form | Or a **registration form** is a list of fields that a user will complete with information and send to a company or individual. |
-| Journey | The act of traveling from one place to another |
-| Notification | messages you receive via email |  
-
 
 
 
