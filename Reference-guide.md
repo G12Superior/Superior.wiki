@@ -10,7 +10,7 @@ The Superiority Unit System was made to help Umm Al-Qura University students and
 ___
 
 
-##  You should know...
+##  You must know...
 
  This system is only for Umm Al-Qura University students and supervisors, and it follows the university's rules and regulations.
 
