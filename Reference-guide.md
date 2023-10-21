@@ -63,10 +63,9 @@ ___
 | Page | Content |
 |--- | ---|
 | banned | You cannot use the services provided by the system |
-| 8 | Manage meeting|
-| 9 |advertisement |
+| Register in form | Or a registration form is a list of fields that a user will input data into and submit to a company or individual |
+| Journey | The act of traveling from one place to another |
 | 10 |  Working with superior student|
-| 11 |  work with a list of superior students|
 
 
 
