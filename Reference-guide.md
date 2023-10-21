@@ -38,6 +38,8 @@ ___
 | Register in form | Or a **registration form** is a list of fields that a user will complete with information and send to a company or individual. |
 | Journey | The act of traveling from one place to another |
 | Notification | messages you receive via email |  
+| Notification | messages you receive via email | 
+| Notification | messages you receive via email | 
 
 ___
 
