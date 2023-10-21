@@ -24,7 +24,7 @@ ___
 ___
 
 
-##  Elements of interface...
+##  Elements of Userbar...
 
  ![](https://github.com/G12Superior/Superior/blob/main/IMG_1811.jpeg)
 
@@ -35,7 +35,6 @@ ___
 | words | meaning |
 |--- | ---|
 | Banned | You cannot use the services provided by the system |
-| Interface | It is the image shown by tablets |
 | Journey | The act of traveling from one place to another |
 | Notification | messages you receive via email |  
 | Prerequisites|something required beforehand or necessary as preparation for something else |  
