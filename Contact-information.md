@@ -2,7 +2,7 @@ Page 17
 
 ***
 
-We are more than happy to answer your questions and help you with your problems in the Superiority unit.
+We are more than happy to answer your questions and help you with your problems in the Superiority Unit.
 
 ## You can reach us through:
 
