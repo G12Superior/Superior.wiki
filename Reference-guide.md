@@ -48,7 +48,7 @@ ___
 ##  You must use...
 
 
-A suitable format for sharing images like PNG and JPEG. 
+PNG and JPEG are the suitable formats for sharing images.
 
 ___
 
