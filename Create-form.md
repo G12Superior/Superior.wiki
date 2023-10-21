@@ -26,3 +26,6 @@ Once you add and post your course form, it becomes visible to everyone on the we
 
 ## Example
 
+Here is an explanation of how to do this, kindly start the video by clicking on the provided image.
+
+[![Watch the video](https://img.youtube.com/vi/‏hBZ8EZG3UTM/hqdefault.jpg)](https://www.youtube.com/embed/‏hBZ8EZG3UTM)
