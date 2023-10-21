@@ -43,7 +43,7 @@ ___
 
  > ***I cannot add a superior student to the list***. 
 
-Most likely, you are a supervisor with a new membership. [Contact support team](mailto:support@gmail.com) to solve the problem.  
+Most likely, you are a supervisor with a new membership. [Contact support team](mailto:cis@uqu.edu.sa) to solve the problem.  
 
  > ***The advertisement or course image does not appear***. 
 
