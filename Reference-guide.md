@@ -63,10 +63,7 @@ Most likely, you are a supervisor with a new membership. [Contact support team](
 * Click on the auto-save button before leaving the page. 
 * It may be a connection problem if you are using a cellular network. Use Wi-Fi. 
 
- > ***I cannot write in chat***. 
-
- Make sure that your account has not been banned. 
-
+ 
 
 
 
