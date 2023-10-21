@@ -60,12 +60,12 @@ Most likely, you are a supervisor with a new membership. [Contact support team](
 
 ___
 
-| Page | Content |
+| words | meaning |
 |--- | ---|
-| banned | You cannot use the services provided by the system |
+| Banned | You cannot use the services provided by the system |
 | Register in form | Or a registration form is a list of fields that a user will input data into and submit to a company or individual |
 | Journey | The act of traveling from one place to another |
-| 10 |  Working with superior student|
+| Notification | messages you receive via email |  
 
 
 
