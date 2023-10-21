@@ -30,6 +30,8 @@ ___
 
 ___
 
+##  Definition of uncommon words...
+
 | words | meaning |
 |--- | ---|
 | Banned | You cannot use the services provided by the system |
