@@ -62,7 +62,7 @@ ___
 
 | Page | Content |
 |--- | ---|
-| 7 | Create form|
+| banned | You cannot use the services provided by the system |
 | 8 | Manage meeting|
 | 9 |advertisement |
 | 10 |  Working with superior student|
