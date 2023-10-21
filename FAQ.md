@@ -26,3 +26,9 @@ ___
 >   How can I know if I have been accepted into the course?
 
 You will receive a notification if you are accepted into the course. In addition, the responsible supervisor will reach out to all participants.
+___
+
+> Why cannot write in chat?
+
+ Make sure that your account has not been banned. 
+
