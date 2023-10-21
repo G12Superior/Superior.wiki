@@ -7,25 +7,29 @@ Page 15
 
 The Superiority Unit System was made to help Umm Al-Qura University students and supervisors by building a system that allows them to communicate with each other and provide services, such as posting advertisements and managing meetings. It also provides courses that help you develop yourself in any field.
 
-
 ___
+
 
 ##  You should know...
 
  This system is only for Umm Al-Qura University students and supervisors, and it follows the university's rules and regulations.
+
 ___
+
 
 ##  Share useful courses and journeys
 
  ![](https://github.com/G12Superior/Superior/blob/d1b545ad4192e7392a18c61f57fc4a1826fa7c76/IMG_0518.jpeg)
-___
 
+___
 
 
 ##  Elements of interface...
 
  ![](https://github.com/G12Superior/Superior/blob/main/IMG_1811.jpeg)
+
 ___
+
  
 ##  You must use...
 
@@ -33,6 +37,7 @@ ___
 A suitable format for sharing images like PNG and JPEG. 
 
 ___
+
 
 ##  Tips for problems you may encounter...
 
@@ -52,8 +57,6 @@ Most likely, you are a supervisor with a new membership. [Contact support team](
  > ***I cannot write in chat***. 
 
  Make sure that your account has not been banned. 
-
-
 ___
 
 
