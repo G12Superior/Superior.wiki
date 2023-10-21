@@ -16,7 +16,7 @@ Page 1
 | 7 |   Create form
 | 8 |   Manage meeting
 | 9 |   Post advertisement
-| 10 |   Working with superior students' page
+| 10 |   Working with superior students' pages
 | 11 |   Work with a list of superior students
 | 12 | [Students services](https://github.com/G12Superior/Superior/wiki/Students-services)
 | 13 |   Register in form
