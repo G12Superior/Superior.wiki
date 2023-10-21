@@ -24,7 +24,7 @@ ___
 ___
 
 
-##  Elements of userbar...
+##  Elements of the userbar...
 
  ![](https://github.com/G12Superior/Superior/blob/main/IMG_1811.jpeg)
 
