@@ -63,7 +63,7 @@ ___
 | words | meaning |
 |--- | ---|
 | Banned | You cannot use the services provided by the system |
-| Register in form | Or a registration form is a list of fields that a user will input data into and submit to a company or individual |
+| Register in form | Or a **registration form** is a list of fields that a user will complete with information and send to a company or individual. |
 | Journey | The act of traveling from one place to another |
 | Notification | messages you receive via email |  
 
