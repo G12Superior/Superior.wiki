@@ -15,7 +15,7 @@ This page provides you with the opportunity to learn the steps involved in manag
 
 ## Steps
 
- ![](https://github.com/G12Superior/Superior/blob/6280cc588089b7544e43321f679d0bb6d20cdd72/IMG_0516.jpeg)
+![Smart Art](https://github.com/G12Superior/Superior/blob/7e8e0d872d13485c656252f4b9d3f4136fb1d301/IMG_0527.jpeg)
 
 ## Expected results
 
