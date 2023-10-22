@@ -34,10 +34,10 @@ ___
 
 | words | meaning |
 |--- | ---|
-| Banned | You cannot use the services provided by the system |
-| Journey | The act of traveling from one place to another |
-| Notification | Messages you receive via email |  
-| Prerequisites|Something required beforehand or necessary as preparation for something else |  
+| Banned | You cannot use the services provided by the system. |
+| Journey | The act of traveling from one place to another. |
+| Notification | Messages you receive via email. |  
+| Prerequisites|Something required beforehand or necessary as preparation for something else. |  
 | Register in form | Or a **registration form** is a list of fields that a user will complete with information and send to a company or individual. |
 
 
